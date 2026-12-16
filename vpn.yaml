@@ -5,2542 +5,314 @@ mode: Rule
 log-level: info
 external-controller: :9090
 proxies:
-- name: 🇯🇵 【亚洲】日本02丨直连
-  server: aws-jp02v4.52pokemon66.cc
-  port: 443
-  type: trojan
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇰🇷 【亚洲】韩国01三网优化 2x
-  server: aws-kr01v4.52pokemon66.cc
-  port: 443
-  type: trojan
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  sni: m.sinsangmarket.kr
-  skip-cert-verify: false
-  udp: true
-- name: 🇭🇰 【亚洲】香港01丨V6【1x】
-  server: ptxlv601.131497.xyz
-  port: 54357
-  type: trojan
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  sni: www.lamer.com.hk
-  skip-cert-verify: false
-  udp: true
-- name: 🇭🇰 【亚洲】香港02丨V6【1x】
-  server: ptxlv602.131497.xyz
-  port: 54357
-  type: trojan
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  sni: www.lamer.com.hk
-  skip-cert-verify: false
-  udp: true
-- name: 🇸🇬 【亚洲】新加坡01丨V6【1x】
-  server: ptxlv601.131497.xyz
-  port: 54258
-  type: trojan
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇸🇬 【亚洲】新加坡02丨V6【1x】
-  server: ptxlv602.131497.xyz
-  port: 54258
-  type: trojan
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本01丨V6【1x】
-  server: ptxlv601.131497.xyz
-  port: 54261
-  type: trojan
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本02丨V6【1x】
-  server: ptxlv602.131497.xyz
-  port: 54261
-  type: trojan
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇺🇸 【北美洲】美国01丨V6【1x】
-  server: ptxlv601.131497.xyz
-  port: 54273
-  type: trojan
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇺🇸 【北美洲】美国02丨V6【1x】
-  server: ptxlv602.131497.xyz
-  port: 54273
-  type: trojan
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本02丨直连 2
-  server: aws-jp02v4.52pokemon66.cc
-  port: 443
-  type: trojan
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇰🇷 【亚洲】韩国01三网优化 2x 2
-  server: aws-kr01v4.52pokemon66.cc
-  port: 443
-  type: trojan
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: m.sinsangmarket.kr
-  skip-cert-verify: false
-  udp: true
-- name: 🇭🇰 【亚洲】香港01丨V6【1x】 2
-  server: ptxlv601.131497.xyz
-  port: 54357
-  type: trojan
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: www.lamer.com.hk
-  skip-cert-verify: false
-  udp: true
-- name: 🇭🇰 【亚洲】香港02丨V6【1x】 2
-  server: ptxlv602.131497.xyz
-  port: 54357
-  type: trojan
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: www.lamer.com.hk
-  skip-cert-verify: false
-  udp: true
-- name: 🇸🇬 【亚洲】新加坡01丨V6【1x】 2
-  server: ptxlv601.131497.xyz
-  port: 54258
-  type: trojan
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇸🇬 【亚洲】新加坡02丨V6【1x】 2
-  server: ptxlv602.131497.xyz
-  port: 54258
-  type: trojan
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本01丨V6【1x】 2
-  server: ptxlv601.131497.xyz
-  port: 54261
-  type: trojan
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本02丨V6【1x】 2
-  server: ptxlv602.131497.xyz
-  port: 54261
-  type: trojan
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇺🇸 【北美洲】美国01丨V6【1x】 2
-  server: ptxlv601.131497.xyz
-  port: 54273
-  type: trojan
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇺🇸 【北美洲】美国02丨V6【1x】 2
-  server: ptxlv602.131497.xyz
-  port: 54273
-  type: trojan
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本02丨直连 3
-  server: aws-jp02v4.52pokemon66.cc
-  port: 443
-  type: trojan
-  password: 5e23f202-2d97-4e80-a958-532348ccad95
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇰🇷 【亚洲】韩国01三网优化 2x 3
-  server: aws-kr01v4.52pokemon66.cc
-  port: 443
-  type: trojan
-  password: 5e23f202-2d97-4e80-a958-532348ccad95
-  sni: m.sinsangmarket.kr
-  skip-cert-verify: false
-  udp: true
-- name: 🇭🇰 【亚洲】香港01丨V6【1x】 3
-  server: ptxlv601.131497.xyz
-  port: 54357
-  type: trojan
-  password: 5e23f202-2d97-4e80-a958-532348ccad95
-  sni: www.lamer.com.hk
-  skip-cert-verify: false
-  udp: true
-- name: 🇭🇰 【亚洲】香港02丨V6【1x】 3
-  server: ptxlv602.131497.xyz
-  port: 54357
-  type: trojan
-  password: 5e23f202-2d97-4e80-a958-532348ccad95
-  sni: www.lamer.com.hk
-  skip-cert-verify: false
-  udp: true
-- name: 🇸🇬 【亚洲】新加坡01丨V6【1x】 3
-  server: ptxlv601.131497.xyz
-  port: 54258
-  type: trojan
-  password: 5e23f202-2d97-4e80-a958-532348ccad95
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇸🇬 【亚洲】新加坡02丨V6【1x】 3
-  server: ptxlv602.131497.xyz
-  port: 54258
-  type: trojan
-  password: 5e23f202-2d97-4e80-a958-532348ccad95
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本01丨V6【1x】 3
-  server: ptxlv601.131497.xyz
-  port: 54261
-  type: trojan
-  password: 5e23f202-2d97-4e80-a958-532348ccad95
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本02丨V6【1x】 3
-  server: ptxlv602.131497.xyz
-  port: 54261
-  type: trojan
-  password: 5e23f202-2d97-4e80-a958-532348ccad95
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇺🇸 【北美洲】美国01丨V6【1x】 3
-  server: ptxlv601.131497.xyz
-  port: 54273
-  type: trojan
-  password: 5e23f202-2d97-4e80-a958-532348ccad95
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇺🇸 【北美洲】美国02丨V6【1x】 3
-  server: ptxlv602.131497.xyz
-  port: 54273
-  type: trojan
-  password: 5e23f202-2d97-4e80-a958-532348ccad95
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本02丨直连 4
-  server: aws-jp02v4.52pokemon66.cc
-  port: 443
-  type: trojan
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇰🇷 【亚洲】韩国01三网优化 2x 4
-  server: aws-kr01v4.52pokemon66.cc
-  port: 443
-  type: trojan
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  sni: m.sinsangmarket.kr
-  skip-cert-verify: false
-  udp: true
-- name: 🇭🇰 【亚洲】香港01丨V6【1x】 4
-  server: ptxlv601.131497.xyz
-  port: 54357
-  type: trojan
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  sni: www.lamer.com.hk
-  skip-cert-verify: false
-  udp: true
-- name: 🇭🇰 【亚洲】香港02丨V6【1x】 4
-  server: ptxlv602.131497.xyz
-  port: 54357
-  type: trojan
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  sni: www.lamer.com.hk
-  skip-cert-verify: false
-  udp: true
-- name: 🇸🇬 【亚洲】新加坡01丨V6【1x】 4
-  server: ptxlv601.131497.xyz
-  port: 54258
-  type: trojan
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇸🇬 【亚洲】新加坡02丨V6【1x】 4
-  server: ptxlv602.131497.xyz
-  port: 54258
-  type: trojan
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本01丨V6【1x】 4
-  server: ptxlv601.131497.xyz
-  port: 54261
-  type: trojan
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本02丨V6【1x】 4
-  server: ptxlv602.131497.xyz
-  port: 54261
-  type: trojan
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇺🇸 【北美洲】美国01丨V6【1x】 4
-  server: ptxlv601.131497.xyz
-  port: 54273
-  type: trojan
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇺🇸 【北美洲】美国02丨V6【1x】 4
-  server: ptxlv602.131497.xyz
-  port: 54273
-  type: trojan
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本02丨直连 5
-  server: aws-jp02v4.52pokemon66.cc
-  port: 443
-  type: trojan
-  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇰🇷 【亚洲】韩国01三网优化 2x 5
-  server: aws-kr01v4.52pokemon66.cc
-  port: 443
-  type: trojan
-  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
-  sni: m.sinsangmarket.kr
-  skip-cert-verify: false
-  udp: true
-- name: 🇭🇰 【亚洲】香港01丨V6【1x】 5
-  server: ptxlv601.131497.xyz
-  port: 54357
-  type: trojan
-  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
-  sni: www.lamer.com.hk
-  skip-cert-verify: false
-  udp: true
-- name: 🇭🇰 【亚洲】香港02丨V6【1x】 5
-  server: ptxlv602.131497.xyz
-  port: 54357
-  type: trojan
-  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
-  sni: www.lamer.com.hk
-  skip-cert-verify: false
-  udp: true
-- name: 🇸🇬 【亚洲】新加坡01丨V6【1x】 5
-  server: ptxlv601.131497.xyz
-  port: 54258
-  type: trojan
-  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇸🇬 【亚洲】新加坡02丨V6【1x】 5
-  server: ptxlv602.131497.xyz
-  port: 54258
-  type: trojan
-  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本01丨V6【1x】 5
-  server: ptxlv601.131497.xyz
-  port: 54261
-  type: trojan
-  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本02丨V6【1x】 5
-  server: ptxlv602.131497.xyz
-  port: 54261
-  type: trojan
-  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇺🇸 【北美洲】美国01丨V6【1x】 5
-  server: ptxlv601.131497.xyz
-  port: 54273
-  type: trojan
-  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇺🇸 【北美洲】美国02丨V6【1x】 5
-  server: ptxlv602.131497.xyz
-  port: 54273
-  type: trojan
-  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本02丨直连 6
-  server: aws-jp02v4.52pokemon66.cc
-  port: 443
-  type: trojan
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇰🇷 【亚洲】韩国01三网优化 2x 6
-  server: aws-kr01v4.52pokemon66.cc
-  port: 443
-  type: trojan
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  sni: m.sinsangmarket.kr
-  skip-cert-verify: false
-  udp: true
-- name: 🇭🇰 【亚洲】香港01丨V6【1x】 6
-  server: ptxlv601.131497.xyz
-  port: 54357
-  type: trojan
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  sni: www.lamer.com.hk
-  skip-cert-verify: false
-  udp: true
-- name: 🇭🇰 【亚洲】香港02丨V6【1x】 6
-  server: ptxlv602.131497.xyz
-  port: 54357
-  type: trojan
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  sni: www.lamer.com.hk
-  skip-cert-verify: false
-  udp: true
-- name: 🇸🇬 【亚洲】新加坡01丨V6【1x】 6
-  server: ptxlv601.131497.xyz
-  port: 54258
-  type: trojan
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇸🇬 【亚洲】新加坡02丨V6【1x】 6
-  server: ptxlv602.131497.xyz
-  port: 54258
-  type: trojan
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本01丨V6【1x】 6
-  server: ptxlv601.131497.xyz
-  port: 54261
-  type: trojan
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本02丨V6【1x】 6
-  server: ptxlv602.131497.xyz
-  port: 54261
-  type: trojan
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇺🇸 【北美洲】美国01丨V6【1x】 6
-  server: ptxlv601.131497.xyz
-  port: 54273
-  type: trojan
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇺🇸 【北美洲】美国02丨V6【1x】 6
-  server: ptxlv602.131497.xyz
-  port: 54273
-  type: trojan
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本02丨直连 7
-  server: aws-jp02v4.52pokemon66.cc
-  port: 443
-  type: trojan
-  password: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇰🇷 【亚洲】韩国01三网优化 2x 7
-  server: aws-kr01v4.52pokemon66.cc
-  port: 443
-  type: trojan
-  password: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  sni: m.sinsangmarket.kr
-  skip-cert-verify: false
-  udp: true
-- name: 🇭🇰 【亚洲】香港01丨V6【1x】 7
-  server: ptxlv601.131497.xyz
-  port: 54357
-  type: trojan
-  password: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  sni: www.lamer.com.hk
-  skip-cert-verify: false
-  udp: true
-- name: 🇭🇰 【亚洲】香港02丨V6【1x】 7
-  server: ptxlv602.131497.xyz
-  port: 54357
-  type: trojan
-  password: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  sni: www.lamer.com.hk
-  skip-cert-verify: false
-  udp: true
-- name: 🇸🇬 【亚洲】新加坡01丨V6【1x】 7
-  server: ptxlv601.131497.xyz
-  port: 54258
-  type: trojan
-  password: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇸🇬 【亚洲】新加坡02丨V6【1x】 7
-  server: ptxlv602.131497.xyz
-  port: 54258
-  type: trojan
-  password: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本01丨V6【1x】 7
-  server: ptxlv601.131497.xyz
-  port: 54261
-  type: trojan
-  password: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本02丨V6【1x】 7
-  server: ptxlv602.131497.xyz
-  port: 54261
-  type: trojan
-  password: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇺🇸 【北美洲】美国01丨V6【1x】 7
-  server: ptxlv601.131497.xyz
-  port: 54273
-  type: trojan
-  password: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇺🇸 【北美洲】美国02丨V6【1x】 7
-  server: ptxlv602.131497.xyz
-  port: 54273
-  type: trojan
-  password: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本02丨直连 8
-  server: aws-jp02v4.52pokemon66.cc
-  port: 443
-  type: trojan
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇰🇷 【亚洲】韩国01三网优化 2x 8
-  server: aws-kr01v4.52pokemon66.cc
-  port: 443
-  type: trojan
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: m.sinsangmarket.kr
-  skip-cert-verify: false
-  udp: true
-- name: 🇭🇰 【亚洲】香港01丨V6【1x】 8
-  server: ptxlv601.131497.xyz
-  port: 54357
-  type: trojan
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: www.lamer.com.hk
-  skip-cert-verify: false
-  udp: true
-- name: 🇭🇰 【亚洲】香港02丨V6【1x】 8
-  server: ptxlv602.131497.xyz
-  port: 54357
-  type: trojan
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: www.lamer.com.hk
-  skip-cert-verify: false
-  udp: true
-- name: 🇸🇬 【亚洲】新加坡01丨V6【1x】 8
-  server: ptxlv601.131497.xyz
-  port: 54258
-  type: trojan
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇸🇬 【亚洲】新加坡02丨V6【1x】 8
-  server: ptxlv602.131497.xyz
-  port: 54258
-  type: trojan
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本01丨V6【1x】 8
-  server: ptxlv601.131497.xyz
-  port: 54261
-  type: trojan
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇯🇵 【亚洲】日本02丨V6【1x】 8
-  server: ptxlv602.131497.xyz
-  port: 54261
-  type: trojan
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇺🇸 【北美洲】美国01丨V6【1x】 8
-  server: ptxlv601.131497.xyz
-  port: 54273
-  type: trojan
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: 🇺🇸 【北美洲】美国02丨V6【1x】 8
-  server: ptxlv602.131497.xyz
-  port: 54273
-  type: trojan
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: www.bing.com
-  skip-cert-verify: false
-  udp: true
-- name: ✈️欢迎关注我的频道,❗️
-  type: hysteria2
-  server: 42.200.173.250
-  port: 27086
-  udp: true
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  sni: www.78778m.cn
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: ✈️徐胖虎资源社,❗️
-  type: hysteria2
-  server: 209.9.200.180
-  port: 443
-  udp: true
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  sni: www.78778m.cn
-  skip-cert-verify: true
-- name: ✈️https://t.me/xph_fx,❗️
-  type: hysteria2
-  server: 209.9.200.119
-  port: 443
-  udp: true
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  sni: www.78778m.cn
-  skip-cert-verify: true
-- name: ✈️如遇不可用请更新订阅,❗️
-  type: hysteria2
-  server: 139.162.62.57
-  port: 20859
-  udp: true
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: ✈️置顶广告投放联系@XphyBot,❗️
-  type: hysteria2
-  server: 139.162.48.52
-  port: 23303
-  udp: true
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: ✈️更新日期：2026-12-13,❗️
+- name: 💬欢迎关注我的频道,❗️
   type: vless
-  server: 13.229.134.59
+  server: time.is
   port: 443
   udp: true
-  uuid: :111ec505-576c-4693-b31d-d46c51419e4a
+  uuid: :f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.shopify.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇸🇬 【亚洲】新加坡02丨Vless
+  servername: q20e08sv.pages.dev
+- name: 💬徐胖虎资源社,❗️
   type: vless
-  server: 54.169.13.180
+  server: ip.sb
   port: 443
   udp: true
-  uuid: 111ec505-576c-4693-b31d-d46c51419e4a
+  uuid: :f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.shopify.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: ios
-- name: 🇯🇵【亚洲】日本01丨Vless
+  servername: q20e08sv.pages.dev
+- name: 💬https://t.me/xph_fx,❗️
   type: vless
-  server: 13.158.70.112
+  server: 172.66.206.53
   port: 443
   udp: true
-  uuid: 111ec505-576c-4693-b31d-d46c51419e4a
+  uuid: :f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.bing.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇺🇸【北美洲】美国01原生丨直连【2x】
-  type: hysteria2
-  server: 172.235.36.105
-  port: 37253
-  udp: true
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  sni: bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇺🇸【北美洲】美国02原生丨直连【2x】
-  type: hysteria2
-  server: 172.233.154.246
-  port: 28083
-  udp: true
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇭🇰【亚洲】香港01丨直连
-  type: hysteria2
-  server: 42.200.173.250
-  port: 46263
-  udp: true
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: www.78778m.cn
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇭🇰【亚洲】香港02丨直连
-  type: hysteria2
-  server: 209.9.200.180
-  port: 443
-  udp: true
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: www.78778m.cn
-  skip-cert-verify: true
-- name: 🇭🇰【亚洲】香港03丨直连
-  type: hysteria2
-  server: 209.9.200.119
-  port: 443
-  udp: true
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: www.78778m.cn
-  skip-cert-verify: true
-- name: 🇸🇬【亚洲】新加坡01丨直连
-  type: hysteria2
-  server: 139.162.62.57
-  port: 33369
-  udp: true
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇸🇬【亚洲】新加坡02丨直连
-  type: hysteria2
-  server: 139.162.48.52
-  port: 23800
-  udp: true
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇸🇬 【亚洲】新加坡01丨Vless
+  servername: q20e08sv.pages.dev
+- name: 💬如遇不可用请更新订阅,❗️
   type: vless
-  server: 13.229.134.59
+  server: 104.19.158.134
   port: 443
   udp: true
-  uuid: 0d3d59a8-caea-4b38-9de9-445f8838e600
+  uuid: :f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.shopify.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇸🇬 【亚洲】新加坡02丨Vless 2
+  servername: q20e08sv.pages.dev
+- name: 💬置顶广告投放联系@XphyBot,❗️
   type: vless
-  server: 54.169.13.180
+  server: 104.17.219.210
   port: 443
   udp: true
-  uuid: 0d3d59a8-caea-4b38-9de9-445f8838e600
+  uuid: :f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.shopify.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: ios
-- name: 🇯🇵【亚洲】日本01丨Vless 2
+  servername: q20e08sv.pages.dev
+- name: '优选IPv4_HKG香港_2.33 #4 WS'
   type: vless
-  server: 13.158.70.112
+  server: 104.18.45.60
   port: 443
   udp: true
-  uuid: 0d3d59a8-caea-4b38-9de9-445f8838e600
+  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.bing.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇺🇸【北美洲】美国01原生丨直连【2x】 2
-  type: hysteria2
-  server: 172.235.36.105
-  port: 43818
-  udp: true
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇺🇸【北美洲】美国02原生丨直连【2x】 2
-  type: hysteria2
-  server: 172.233.154.246
-  port: 26580
-  udp: true
-  password: 0d3d59a8-caea-4b38-9de9-445f8838e600
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇭🇰【亚洲】香港01丨直连 2
-  type: hysteria2
-  server: 42.200.173.250
-  port: 29293
-  udp: true
-  password: 5e23f202-2d97-4e80-a958-532348ccad95
-  sni: www.78778m.cn
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇭🇰【亚洲】香港02丨直连 2
-  type: hysteria2
-  server: 209.9.200.180
-  port: 443
-  udp: true
-  password: 5e23f202-2d97-4e80-a958-532348ccad95
-  sni: www.78778m.cn
-  skip-cert-verify: true
-- name: 🇭🇰【亚洲】香港03丨直连 2
-  type: hysteria2
-  server: 209.9.200.119
-  port: 443
-  udp: true
-  password: 5e23f202-2d97-4e80-a958-532348ccad95
-  sni: www.78778m.cn
-  skip-cert-verify: true
-- name: 🇸🇬【亚洲】新加坡01丨直连 2
-  type: hysteria2
-  server: 139.162.62.57
-  port: 37020
-  udp: true
-  password: 5e23f202-2d97-4e80-a958-532348ccad95
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇸🇬【亚洲】新加坡02丨直连 2
-  type: hysteria2
-  server: 139.162.48.52
-  port: 34819
-  udp: true
-  password: 5e23f202-2d97-4e80-a958-532348ccad95
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇸🇬 【亚洲】新加坡01丨Vless 2
+  servername: q20e08sv.pages.dev
+- name: '优选IPv6_SEA西雅图_7.03 #5 WS'
   type: vless
-  server: 13.229.134.59
+  server: '[2606:4700:3035:3a11:def1:faa1:2da2:3f9b]'
   port: 443
   udp: true
-  uuid: 5e23f202-2d97-4e80-a958-532348ccad95
+  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.shopify.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇸🇬 【亚洲】新加坡02丨Vless 3
+  servername: q20e08sv.pages.dev
+- name: '优选IPv6_SEA西雅图_6.62 #6 WS'
   type: vless
-  server: 54.169.13.180
+  server: '[2606:4700:20:3f05:1824:22b1:5ff5:9901]'
   port: 443
   udp: true
-  uuid: 5e23f202-2d97-4e80-a958-532348ccad95
+  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.shopify.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: ios
-- name: 🇯🇵【亚洲】日本01丨Vless 3
+  servername: q20e08sv.pages.dev
+- name: '优选IPv6_SEA西雅图_6.89 #7 WS'
   type: vless
-  server: 13.158.70.112
+  server: '[2606:4700:3035:9f76:927b:9d08:48cd:340d]'
   port: 443
   udp: true
-  uuid: 5e23f202-2d97-4e80-a958-532348ccad95
+  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.bing.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇺🇸【北美洲】美国01原生丨直连【2x】 3
-  type: hysteria2
-  server: 172.235.36.105
-  port: 49450
-  udp: true
-  password: 5e23f202-2d97-4e80-a958-532348ccad95
-  sni: bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇺🇸【北美洲】美国02原生丨直连【2x】 3
-  type: hysteria2
-  server: 172.233.154.246
-  port: 42130
-  udp: true
-  password: 5e23f202-2d97-4e80-a958-532348ccad95
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇭🇰【亚洲】香港01丨直连 3
-  type: hysteria2
-  server: 42.200.173.250
-  port: 25009
-  udp: true
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  sni: www.78778m.cn
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇭🇰【亚洲】香港02丨直连 3
-  type: hysteria2
-  server: 209.9.200.180
-  port: 443
-  udp: true
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  sni: www.78778m.cn
-  skip-cert-verify: true
-- name: 🇭🇰【亚洲】香港03丨直连 3
-  type: hysteria2
-  server: 209.9.200.119
-  port: 443
-  udp: true
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  sni: www.78778m.cn
-  skip-cert-verify: true
-- name: 🇸🇬【亚洲】新加坡01丨直连 3
-  type: hysteria2
-  server: 139.162.62.57
-  port: 21041
-  udp: true
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇸🇬【亚洲】新加坡02丨直连 3
-  type: hysteria2
-  server: 139.162.48.52
-  port: 46092
-  udp: true
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇸🇬 【亚洲】新加坡01丨Vless 3
+  servername: q20e08sv.pages.dev
+- name: '优选IPv6_SEA西雅图_6.48 #8 WS'
   type: vless
-  server: 13.229.134.59
+  server: '[2606:4700:20:a018:17dc:339:6830:156d]'
   port: 443
   udp: true
-  uuid: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
+  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.shopify.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇸🇬 【亚洲】新加坡02丨Vless 4
+  servername: q20e08sv.pages.dev
+- name: '优选IPv4_HKG香港_5.96 #9 WS'
   type: vless
-  server: 54.169.13.180
+  server: 172.66.138.101
   port: 443
   udp: true
-  uuid: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
+  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.shopify.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: ios
-- name: 🇯🇵【亚洲】日本01丨Vless 4
+  servername: q20e08sv.pages.dev
+- name: '优选IPv4_HKG香港_3.68 #10 WS'
   type: vless
-  server: 13.158.70.112
+  server: 104.19.33.223
   port: 443
   udp: true
-  uuid: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
+  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.bing.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇺🇸【北美洲】美国01原生丨直连【2x】 4
-  type: hysteria2
-  server: 172.235.36.105
-  port: 30603
-  udp: true
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  sni: bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇺🇸【北美洲】美国02原生丨直连【2x】 4
-  type: hysteria2
-  server: 172.233.154.246
-  port: 21289
-  udp: true
-  password: 70e50cd9-57ca-4ff4-abe2-eda7324cc560
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇭🇰【亚洲】香港01丨直连 4
-  type: hysteria2
-  server: 42.200.173.250
-  port: 35932
-  udp: true
-  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
-  sni: www.78778m.cn
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇭🇰【亚洲】香港02丨直连 4
-  type: hysteria2
-  server: 209.9.200.180
-  port: 443
-  udp: true
-  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
-  sni: www.78778m.cn
-  skip-cert-verify: true
-- name: 🇭🇰【亚洲】香港03丨直连 4
-  type: hysteria2
-  server: 209.9.200.119
-  port: 443
-  udp: true
-  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
-  sni: www.78778m.cn
-  skip-cert-verify: true
-- name: 🇸🇬【亚洲】新加坡01丨直连 4
-  type: hysteria2
-  server: 139.162.62.57
-  port: 27156
-  udp: true
-  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇸🇬【亚洲】新加坡02丨直连 4
-  type: hysteria2
-  server: 139.162.48.52
-  port: 33228
-  udp: true
-  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇸🇬 【亚洲】新加坡01丨Vless 4
+  servername: q20e08sv.pages.dev
+- name: '优选IPv4_HKG香港_2.82 #11 WS'
   type: vless
-  server: 13.229.134.59
+  server: 104.18.47.114
   port: 443
   udp: true
-  uuid: 8f1b2918-5442-47d8-81c1-43dc47a502c7
+  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.shopify.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇸🇬 【亚洲】新加坡02丨Vless 5
+  servername: q20e08sv.pages.dev
+- name: '优选IPv4_HKG香港_2.73 #12 WS'
   type: vless
-  server: 54.169.13.180
+  server: 104.17.184.139
   port: 443
   udp: true
-  uuid: 8f1b2918-5442-47d8-81c1-43dc47a502c7
+  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.shopify.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: ios
-- name: 🇯🇵【亚洲】日本01丨Vless 5
+  servername: q20e08sv.pages.dev
+- name: '优选IPv6_SJC圣何塞_5.54 #13 WS'
   type: vless
-  server: 13.158.70.112
+  server: '[2606:4700:0:df51:cc49:19c4:1e8a:6f3a]'
   port: 443
   udp: true
-  uuid: 8f1b2918-5442-47d8-81c1-43dc47a502c7
+  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.bing.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇺🇸【北美洲】美国01原生丨直连【2x】 5
-  type: hysteria2
-  server: 172.235.36.105
-  port: 27490
-  udp: true
-  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
-  sni: bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇺🇸【北美洲】美国02原生丨直连【2x】 5
-  type: hysteria2
-  server: 172.233.154.246
-  port: 27159
-  udp: true
-  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇭🇰【亚洲】香港01丨直连 5
-  type: hysteria2
-  server: 42.200.173.250
-  port: 24249
-  udp: true
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  sni: www.78778m.cn
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇭🇰【亚洲】香港02丨直连 5
-  type: hysteria2
-  server: 209.9.200.180
-  port: 443
-  udp: true
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  sni: www.78778m.cn
-  skip-cert-verify: true
-- name: 🇭🇰【亚洲】香港03丨直连 5
-  type: hysteria2
-  server: 209.9.200.119
-  port: 443
-  udp: true
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  sni: www.78778m.cn
-  skip-cert-verify: true
-- name: 🇸🇬【亚洲】新加坡01丨直连 5
-  type: hysteria2
-  server: 139.162.62.57
-  port: 24724
-  udp: true
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇸🇬【亚洲】新加坡02丨直连 5
-  type: hysteria2
-  server: 139.162.48.52
-  port: 48358
-  udp: true
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇸🇬 【亚洲】新加坡01丨Vless 5
+  servername: q20e08sv.pages.dev
+- name: '优选IPv6_SEA西雅图_5.49 #14 WS'
   type: vless
-  server: 13.229.134.59
+  server: '[2606:4700:3037:cfc1:ef17:253c:8dbb:36c1]'
   port: 443
   udp: true
-  uuid: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
+  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.shopify.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇸🇬 【亚洲】新加坡02丨Vless 6
+  servername: q20e08sv.pages.dev
+- name: '优选IPv6_SEA西雅图_5.18 #15 WS'
   type: vless
-  server: 54.169.13.180
+  server: '[2606:4700:20:4292:fec:6adb:aeb7:f0e0]'
   port: 443
   udp: true
-  uuid: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
+  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.shopify.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: ios
-- name: 🇯🇵【亚洲】日本01丨Vless 6
+  servername: q20e08sv.pages.dev
+- name: '优选IPv6_SEA西雅图_5.18 #16 WS'
   type: vless
-  server: 13.158.70.112
+  server: '[2606:4700:3035:22d:d76e:1601:6b5e:257c]'
   port: 443
   udp: true
-  uuid: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
+  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
   tls: true
-  servername: www.bing.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇺🇸【北美洲】美国01原生丨直连【2x】 6
-  type: hysteria2
-  server: 172.235.36.105
-  port: 43368
-  udp: true
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  sni: bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇺🇸【北美洲】美国02原生丨直连【2x】 6
-  type: hysteria2
-  server: 172.233.154.246
-  port: 26436
-  udp: true
-  password: 2c2fd1a3-3178-4c85-a835-cbe9cb4274e5
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇭🇰【亚洲】香港01丨直连 6
-  type: hysteria2
-  server: 42.200.173.250
-  port: 30929
-  udp: true
-  password: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  sni: www.78778m.cn
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇭🇰【亚洲】香港02丨直连 6
-  type: hysteria2
-  server: 209.9.200.180
-  port: 443
-  udp: true
-  password: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  sni: www.78778m.cn
-  skip-cert-verify: true
-- name: 🇭🇰【亚洲】香港03丨直连 6
-  type: hysteria2
-  server: 209.9.200.119
-  port: 443
-  udp: true
-  password: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  sni: www.78778m.cn
-  skip-cert-verify: true
-- name: 🇸🇬【亚洲】新加坡01丨直连 6
-  type: hysteria2
-  server: 139.162.62.57
-  port: 32970
-  udp: true
-  password: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇸🇬【亚洲】新加坡02丨直连 6
-  type: hysteria2
-  server: 139.162.48.52
-  port: 29799
-  udp: true
-  password: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇸🇬 【亚洲】新加坡01丨Vless 6
-  type: vless
-  server: 13.229.134.59
-  port: 443
-  udp: true
-  uuid: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  tls: true
-  servername: www.shopify.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇸🇬 【亚洲】新加坡02丨Vless 7
-  type: vless
-  server: 54.169.13.180
-  port: 443
-  udp: true
-  uuid: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  tls: true
-  servername: www.shopify.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: ios
-- name: 🇯🇵【亚洲】日本01丨Vless 7
-  type: vless
-  server: 13.158.70.112
-  port: 443
-  udp: true
-  uuid: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  tls: true
-  servername: www.bing.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇺🇸【北美洲】美国01原生丨直连【2x】 7
-  type: hysteria2
-  server: 172.235.36.105
-  port: 27953
-  udp: true
-  password: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  sni: bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇺🇸【北美洲】美国02原生丨直连【2x】 7
-  type: hysteria2
-  server: 172.233.154.246
-  port: 24178
-  udp: true
-  password: 97a4e141-a9ac-45d8-986d-da5d24d2c58b
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇭🇰【亚洲】香港01丨直连 7
-  type: hysteria2
-  server: 42.200.173.250
-  port: 22469
-  udp: true
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: www.78778m.cn
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇭🇰【亚洲】香港02丨直连 7
-  type: hysteria2
-  server: 209.9.200.180
-  port: 443
-  udp: true
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: www.78778m.cn
-  skip-cert-verify: true
-- name: 🇭🇰【亚洲】香港03丨直连 7
-  type: hysteria2
-  server: 209.9.200.119
-  port: 443
-  udp: true
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: www.78778m.cn
-  skip-cert-verify: true
-- name: 🇸🇬【亚洲】新加坡01丨直连 7
-  type: hysteria2
-  server: 139.162.62.57
-  port: 22173
-  udp: true
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇸🇬【亚洲】新加坡02丨直连 7
-  type: hysteria2
-  server: 139.162.48.52
-  port: 48213
-  udp: true
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇸🇬 【亚洲】新加坡01丨Vless 7
-  type: vless
-  server: 13.229.134.59
-  port: 443
-  udp: true
-  uuid: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  tls: true
-  servername: www.shopify.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇸🇬 【亚洲】新加坡02丨Vless 8
-  type: vless
-  server: 54.169.13.180
-  port: 443
-  udp: true
-  uuid: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  tls: true
-  servername: www.shopify.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: ios
-- name: 🇯🇵【亚洲】日本01丨Vless 8
-  type: vless
-  server: 13.158.70.112
-  port: 443
-  udp: true
-  uuid: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  tls: true
-  servername: www.bing.com
-  skip-cert-verify: true
-  flow: xtls-rprx-vision
-  client-fingerprint: chrome
-- name: 🇺🇸【北美洲】美国01原生丨直连【2x】 8
-  type: hysteria2
-  server: 172.235.36.105
-  port: 44252
-  udp: true
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
-- name: 🇺🇸【北美洲】美国02原生丨直连【2x】 8
-  type: hysteria2
-  server: 172.233.154.246
-  port: 35149
-  udp: true
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  sni: www.bing.com
-  skip-cert-verify: true
-  ports: 20000-50000
+  servername: q20e08sv.pages.dev
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
   - 🔁 故障切换
-  - ⚡ Hysteria2 自动
   - 🔐 VLESS 自动
-  - 🚀 Trojan 自动
   - 🇭🇰 香港自动
   - 🇯🇵 日本自动
   - 🇸🇬 新加坡自动
   - 🇺🇸 美国自动
   - 🌐 其他地区自动
   - DIRECT
-  - 🇯🇵 【亚洲】日本02丨直连
-  - 🇰🇷 【亚洲】韩国01三网优化 2x
-  - 🇭🇰 【亚洲】香港01丨V6【1x】
-  - 🇭🇰 【亚洲】香港02丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】
-  - 🇯🇵 【亚洲】日本01丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨V6【1x】
-  - 🇺🇸 【北美洲】美国01丨V6【1x】
-  - 🇺🇸 【北美洲】美国02丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨直连 2
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 2
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 2
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨直连 3
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 3
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 3
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨直连 4
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 4
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 4
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨直连 5
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 5
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 5
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨直连 6
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 6
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 6
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨直连 7
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 7
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 7
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨直连 8
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 8
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 8
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 8
-  - ✈️欢迎关注我的频道,❗️
-  - ✈️徐胖虎资源社,❗️
-  - ✈️https://t.me/xph_fx,❗️
-  - ✈️如遇不可用请更新订阅,❗️
-  - ✈️置顶广告投放联系@XphyBot,❗️
-  - ✈️更新日期：2026-12-13,❗️
-  - 🇸🇬 【亚洲】新加坡02丨Vless
-  - 🇯🇵【亚洲】日本01丨Vless
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】
-  - 🇭🇰【亚洲】香港01丨直连
-  - 🇭🇰【亚洲】香港02丨直连
-  - 🇭🇰【亚洲】香港03丨直连
-  - 🇸🇬【亚洲】新加坡01丨直连
-  - 🇸🇬【亚洲】新加坡02丨直连
-  - 🇸🇬 【亚洲】新加坡01丨Vless
-  - 🇸🇬 【亚洲】新加坡02丨Vless 2
-  - 🇯🇵【亚洲】日本01丨Vless 2
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 2
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 2
-  - 🇭🇰【亚洲】香港01丨直连 2
-  - 🇭🇰【亚洲】香港02丨直连 2
-  - 🇭🇰【亚洲】香港03丨直连 2
-  - 🇸🇬【亚洲】新加坡01丨直连 2
-  - 🇸🇬【亚洲】新加坡02丨直连 2
-  - 🇸🇬 【亚洲】新加坡01丨Vless 2
-  - 🇸🇬 【亚洲】新加坡02丨Vless 3
-  - 🇯🇵【亚洲】日本01丨Vless 3
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 3
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 3
-  - 🇭🇰【亚洲】香港01丨直连 3
-  - 🇭🇰【亚洲】香港02丨直连 3
-  - 🇭🇰【亚洲】香港03丨直连 3
-  - 🇸🇬【亚洲】新加坡01丨直连 3
-  - 🇸🇬【亚洲】新加坡02丨直连 3
-  - 🇸🇬 【亚洲】新加坡01丨Vless 3
-  - 🇸🇬 【亚洲】新加坡02丨Vless 4
-  - 🇯🇵【亚洲】日本01丨Vless 4
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 4
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 4
-  - 🇭🇰【亚洲】香港01丨直连 4
-  - 🇭🇰【亚洲】香港02丨直连 4
-  - 🇭🇰【亚洲】香港03丨直连 4
-  - 🇸🇬【亚洲】新加坡01丨直连 4
-  - 🇸🇬【亚洲】新加坡02丨直连 4
-  - 🇸🇬 【亚洲】新加坡01丨Vless 4
-  - 🇸🇬 【亚洲】新加坡02丨Vless 5
-  - 🇯🇵【亚洲】日本01丨Vless 5
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 5
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 5
-  - 🇭🇰【亚洲】香港01丨直连 5
-  - 🇭🇰【亚洲】香港02丨直连 5
-  - 🇭🇰【亚洲】香港03丨直连 5
-  - 🇸🇬【亚洲】新加坡01丨直连 5
-  - 🇸🇬【亚洲】新加坡02丨直连 5
-  - 🇸🇬 【亚洲】新加坡01丨Vless 5
-  - 🇸🇬 【亚洲】新加坡02丨Vless 6
-  - 🇯🇵【亚洲】日本01丨Vless 6
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 6
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 6
-  - 🇭🇰【亚洲】香港01丨直连 6
-  - 🇭🇰【亚洲】香港02丨直连 6
-  - 🇭🇰【亚洲】香港03丨直连 6
-  - 🇸🇬【亚洲】新加坡01丨直连 6
-  - 🇸🇬【亚洲】新加坡02丨直连 6
-  - 🇸🇬 【亚洲】新加坡01丨Vless 6
-  - 🇸🇬 【亚洲】新加坡02丨Vless 7
-  - 🇯🇵【亚洲】日本01丨Vless 7
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 7
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 7
-  - 🇭🇰【亚洲】香港01丨直连 7
-  - 🇭🇰【亚洲】香港02丨直连 7
-  - 🇭🇰【亚洲】香港03丨直连 7
-  - 🇸🇬【亚洲】新加坡01丨直连 7
-  - 🇸🇬【亚洲】新加坡02丨直连 7
-  - 🇸🇬 【亚洲】新加坡01丨Vless 7
-  - 🇸🇬 【亚洲】新加坡02丨Vless 8
-  - 🇯🇵【亚洲】日本01丨Vless 8
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 8
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 8
+  - 💬欢迎关注我的频道,❗️
+  - 💬徐胖虎资源社,❗️
+  - 💬https://t.me/xph_fx,❗️
+  - 💬如遇不可用请更新订阅,❗️
+  - 💬置顶广告投放联系@XphyBot,❗️
+  - '优选IPv4_HKG香港_2.33 #4 WS'
+  - '优选IPv6_SEA西雅图_7.03 #5 WS'
+  - '优选IPv6_SEA西雅图_6.62 #6 WS'
+  - '优选IPv6_SEA西雅图_6.89 #7 WS'
+  - '优选IPv6_SEA西雅图_6.48 #8 WS'
+  - '优选IPv4_HKG香港_5.96 #9 WS'
+  - '优选IPv4_HKG香港_3.68 #10 WS'
+  - '优选IPv4_HKG香港_2.82 #11 WS'
+  - '优选IPv4_HKG香港_2.73 #12 WS'
+  - '优选IPv6_SJC圣何塞_5.54 #13 WS'
+  - '优选IPv6_SEA西雅图_5.49 #14 WS'
+  - '优选IPv6_SEA西雅图_5.18 #15 WS'
+  - '优选IPv6_SEA西雅图_5.18 #16 WS'
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - 🇯🇵 【亚洲】日本02丨直连
-  - 🇰🇷 【亚洲】韩国01三网优化 2x
-  - 🇭🇰 【亚洲】香港01丨V6【1x】
-  - 🇭🇰 【亚洲】香港02丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】
-  - 🇯🇵 【亚洲】日本01丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨V6【1x】
-  - 🇺🇸 【北美洲】美国01丨V6【1x】
-  - 🇺🇸 【北美洲】美国02丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨直连 2
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 2
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 2
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨直连 3
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 3
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 3
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨直连 4
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 4
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 4
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨直连 5
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 5
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 5
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨直连 6
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 6
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 6
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨直连 7
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 7
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 7
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨直连 8
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 8
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 8
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 8
-  - ✈️欢迎关注我的频道,❗️
-  - ✈️徐胖虎资源社,❗️
-  - ✈️https://t.me/xph_fx,❗️
-  - ✈️如遇不可用请更新订阅,❗️
-  - ✈️置顶广告投放联系@XphyBot,❗️
-  - ✈️更新日期：2026-12-13,❗️
-  - 🇸🇬 【亚洲】新加坡02丨Vless
-  - 🇯🇵【亚洲】日本01丨Vless
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】
-  - 🇭🇰【亚洲】香港01丨直连
-  - 🇭🇰【亚洲】香港02丨直连
-  - 🇭🇰【亚洲】香港03丨直连
-  - 🇸🇬【亚洲】新加坡01丨直连
-  - 🇸🇬【亚洲】新加坡02丨直连
-  - 🇸🇬 【亚洲】新加坡01丨Vless
-  - 🇸🇬 【亚洲】新加坡02丨Vless 2
-  - 🇯🇵【亚洲】日本01丨Vless 2
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 2
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 2
-  - 🇭🇰【亚洲】香港01丨直连 2
-  - 🇭🇰【亚洲】香港02丨直连 2
-  - 🇭🇰【亚洲】香港03丨直连 2
-  - 🇸🇬【亚洲】新加坡01丨直连 2
-  - 🇸🇬【亚洲】新加坡02丨直连 2
-  - 🇸🇬 【亚洲】新加坡01丨Vless 2
-  - 🇸🇬 【亚洲】新加坡02丨Vless 3
-  - 🇯🇵【亚洲】日本01丨Vless 3
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 3
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 3
-  - 🇭🇰【亚洲】香港01丨直连 3
-  - 🇭🇰【亚洲】香港02丨直连 3
-  - 🇭🇰【亚洲】香港03丨直连 3
-  - 🇸🇬【亚洲】新加坡01丨直连 3
-  - 🇸🇬【亚洲】新加坡02丨直连 3
-  - 🇸🇬 【亚洲】新加坡01丨Vless 3
-  - 🇸🇬 【亚洲】新加坡02丨Vless 4
-  - 🇯🇵【亚洲】日本01丨Vless 4
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 4
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 4
-  - 🇭🇰【亚洲】香港01丨直连 4
-  - 🇭🇰【亚洲】香港02丨直连 4
-  - 🇭🇰【亚洲】香港03丨直连 4
-  - 🇸🇬【亚洲】新加坡01丨直连 4
-  - 🇸🇬【亚洲】新加坡02丨直连 4
-  - 🇸🇬 【亚洲】新加坡01丨Vless 4
-  - 🇸🇬 【亚洲】新加坡02丨Vless 5
-  - 🇯🇵【亚洲】日本01丨Vless 5
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 5
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 5
-  - 🇭🇰【亚洲】香港01丨直连 5
-  - 🇭🇰【亚洲】香港02丨直连 5
-  - 🇭🇰【亚洲】香港03丨直连 5
-  - 🇸🇬【亚洲】新加坡01丨直连 5
-  - 🇸🇬【亚洲】新加坡02丨直连 5
-  - 🇸🇬 【亚洲】新加坡01丨Vless 5
-  - 🇸🇬 【亚洲】新加坡02丨Vless 6
-  - 🇯🇵【亚洲】日本01丨Vless 6
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 6
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 6
-  - 🇭🇰【亚洲】香港01丨直连 6
-  - 🇭🇰【亚洲】香港02丨直连 6
-  - 🇭🇰【亚洲】香港03丨直连 6
-  - 🇸🇬【亚洲】新加坡01丨直连 6
-  - 🇸🇬【亚洲】新加坡02丨直连 6
-  - 🇸🇬 【亚洲】新加坡01丨Vless 6
-  - 🇸🇬 【亚洲】新加坡02丨Vless 7
-  - 🇯🇵【亚洲】日本01丨Vless 7
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 7
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 7
-  - 🇭🇰【亚洲】香港01丨直连 7
-  - 🇭🇰【亚洲】香港02丨直连 7
-  - 🇭🇰【亚洲】香港03丨直连 7
-  - 🇸🇬【亚洲】新加坡01丨直连 7
-  - 🇸🇬【亚洲】新加坡02丨直连 7
-  - 🇸🇬 【亚洲】新加坡01丨Vless 7
-  - 🇸🇬 【亚洲】新加坡02丨Vless 8
-  - 🇯🇵【亚洲】日本01丨Vless 8
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 8
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 8
+  - DIRECT
+  - 💬欢迎关注我的频道,❗️
+  - 💬徐胖虎资源社,❗️
+  - 💬https://t.me/xph_fx,❗️
+  - 💬如遇不可用请更新订阅,❗️
+  - 💬置顶广告投放联系@XphyBot,❗️
+  - '优选IPv4_HKG香港_2.33 #4 WS'
+  - '优选IPv6_SEA西雅图_7.03 #5 WS'
+  - '优选IPv6_SEA西雅图_6.62 #6 WS'
+  - '优选IPv6_SEA西雅图_6.89 #7 WS'
+  - '优选IPv6_SEA西雅图_6.48 #8 WS'
+  - '优选IPv4_HKG香港_5.96 #9 WS'
+  - '优选IPv4_HKG香港_3.68 #10 WS'
+  - '优选IPv4_HKG香港_2.82 #11 WS'
+  - '优选IPv4_HKG香港_2.73 #12 WS'
+  - '优选IPv6_SJC圣何塞_5.54 #13 WS'
+  - '优选IPv6_SEA西雅图_5.49 #14 WS'
+  - '优选IPv6_SEA西雅图_5.18 #15 WS'
+  - '优选IPv6_SEA西雅图_5.18 #16 WS'
 - name: 🔁 故障切换
   type: fallback
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - ⚡ Hysteria2 自动
   - 🔐 VLESS 自动
-  - 🚀 Trojan 自动
-- name: ⚡ Hysteria2 自动
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 80
-  proxies:
-  - ✈️欢迎关注我的频道,❗️
-  - ✈️徐胖虎资源社,❗️
-  - ✈️https://t.me/xph_fx,❗️
-  - ✈️如遇不可用请更新订阅,❗️
-  - ✈️置顶广告投放联系@XphyBot,❗️
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】
-  - 🇭🇰【亚洲】香港01丨直连
-  - 🇭🇰【亚洲】香港02丨直连
-  - 🇭🇰【亚洲】香港03丨直连
-  - 🇸🇬【亚洲】新加坡01丨直连
-  - 🇸🇬【亚洲】新加坡02丨直连
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 2
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 2
-  - 🇭🇰【亚洲】香港01丨直连 2
-  - 🇭🇰【亚洲】香港02丨直连 2
-  - 🇭🇰【亚洲】香港03丨直连 2
-  - 🇸🇬【亚洲】新加坡01丨直连 2
-  - 🇸🇬【亚洲】新加坡02丨直连 2
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 3
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 3
-  - 🇭🇰【亚洲】香港01丨直连 3
-  - 🇭🇰【亚洲】香港02丨直连 3
-  - 🇭🇰【亚洲】香港03丨直连 3
-  - 🇸🇬【亚洲】新加坡01丨直连 3
-  - 🇸🇬【亚洲】新加坡02丨直连 3
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 4
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 4
-  - 🇭🇰【亚洲】香港01丨直连 4
-  - 🇭🇰【亚洲】香港02丨直连 4
-  - 🇭🇰【亚洲】香港03丨直连 4
-  - 🇸🇬【亚洲】新加坡01丨直连 4
-  - 🇸🇬【亚洲】新加坡02丨直连 4
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 5
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 5
-  - 🇭🇰【亚洲】香港01丨直连 5
-  - 🇭🇰【亚洲】香港02丨直连 5
-  - 🇭🇰【亚洲】香港03丨直连 5
-  - 🇸🇬【亚洲】新加坡01丨直连 5
-  - 🇸🇬【亚洲】新加坡02丨直连 5
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 6
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 6
-  - 🇭🇰【亚洲】香港01丨直连 6
-  - 🇭🇰【亚洲】香港02丨直连 6
-  - 🇭🇰【亚洲】香港03丨直连 6
-  - 🇸🇬【亚洲】新加坡01丨直连 6
-  - 🇸🇬【亚洲】新加坡02丨直连 6
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 7
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 7
-  - 🇭🇰【亚洲】香港01丨直连 7
-  - 🇭🇰【亚洲】香港02丨直连 7
-  - 🇭🇰【亚洲】香港03丨直连 7
-  - 🇸🇬【亚洲】新加坡01丨直连 7
-  - 🇸🇬【亚洲】新加坡02丨直连 7
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 8
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 8
 - name: 🔐 VLESS 自动
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
   proxies:
-  - ✈️更新日期：2026-12-13,❗️
-  - 🇸🇬 【亚洲】新加坡02丨Vless
-  - 🇯🇵【亚洲】日本01丨Vless
-  - 🇸🇬 【亚洲】新加坡01丨Vless
-  - 🇸🇬 【亚洲】新加坡02丨Vless 2
-  - 🇯🇵【亚洲】日本01丨Vless 2
-  - 🇸🇬 【亚洲】新加坡01丨Vless 2
-  - 🇸🇬 【亚洲】新加坡02丨Vless 3
-  - 🇯🇵【亚洲】日本01丨Vless 3
-  - 🇸🇬 【亚洲】新加坡01丨Vless 3
-  - 🇸🇬 【亚洲】新加坡02丨Vless 4
-  - 🇯🇵【亚洲】日本01丨Vless 4
-  - 🇸🇬 【亚洲】新加坡01丨Vless 4
-  - 🇸🇬 【亚洲】新加坡02丨Vless 5
-  - 🇯🇵【亚洲】日本01丨Vless 5
-  - 🇸🇬 【亚洲】新加坡01丨Vless 5
-  - 🇸🇬 【亚洲】新加坡02丨Vless 6
-  - 🇯🇵【亚洲】日本01丨Vless 6
-  - 🇸🇬 【亚洲】新加坡01丨Vless 6
-  - 🇸🇬 【亚洲】新加坡02丨Vless 7
-  - 🇯🇵【亚洲】日本01丨Vless 7
-  - 🇸🇬 【亚洲】新加坡01丨Vless 7
-  - 🇸🇬 【亚洲】新加坡02丨Vless 8
-  - 🇯🇵【亚洲】日本01丨Vless 8
-- name: 🚀 Trojan 自动
-  type: url-test
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 80
-  proxies:
-  - 🇯🇵 【亚洲】日本02丨直连
-  - 🇰🇷 【亚洲】韩国01三网优化 2x
-  - 🇭🇰 【亚洲】香港01丨V6【1x】
-  - 🇭🇰 【亚洲】香港02丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】
-  - 🇯🇵 【亚洲】日本01丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨V6【1x】
-  - 🇺🇸 【北美洲】美国01丨V6【1x】
-  - 🇺🇸 【北美洲】美国02丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨直连 2
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 2
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 2
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨直连 3
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 3
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 3
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨直连 4
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 4
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 4
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨直连 5
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 5
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 5
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨直连 6
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 6
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 6
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨直连 7
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 7
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 7
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨直连 8
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 8
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 8
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 8
+  - 💬欢迎关注我的频道,❗️
+  - 💬徐胖虎资源社,❗️
+  - 💬https://t.me/xph_fx,❗️
+  - 💬如遇不可用请更新订阅,❗️
+  - 💬置顶广告投放联系@XphyBot,❗️
+  - '优选IPv4_HKG香港_2.33 #4 WS'
+  - '优选IPv6_SEA西雅图_7.03 #5 WS'
+  - '优选IPv6_SEA西雅图_6.62 #6 WS'
+  - '优选IPv6_SEA西雅图_6.89 #7 WS'
+  - '优选IPv6_SEA西雅图_6.48 #8 WS'
+  - '优选IPv4_HKG香港_5.96 #9 WS'
+  - '优选IPv4_HKG香港_3.68 #10 WS'
+  - '优选IPv4_HKG香港_2.82 #11 WS'
+  - '优选IPv4_HKG香港_2.73 #12 WS'
+  - '优选IPv6_SJC圣何塞_5.54 #13 WS'
+  - '优选IPv6_SEA西雅图_5.49 #14 WS'
+  - '优选IPv6_SEA西雅图_5.18 #15 WS'
+  - '优选IPv6_SEA西雅图_5.18 #16 WS'
 - name: 🇭🇰 香港自动
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
   proxies:
-  - 🇭🇰 【亚洲】香港01丨V6【1x】
-  - 🇭🇰 【亚洲】香港02丨V6【1x】
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 2
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 2
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 3
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 3
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 4
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 4
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 5
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 5
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 6
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 6
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 7
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 7
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 8
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 8
-  - 🇭🇰【亚洲】香港01丨直连
-  - 🇭🇰【亚洲】香港02丨直连
-  - 🇭🇰【亚洲】香港03丨直连
-  - 🇭🇰【亚洲】香港01丨直连 2
-  - 🇭🇰【亚洲】香港02丨直连 2
-  - 🇭🇰【亚洲】香港03丨直连 2
-  - 🇭🇰【亚洲】香港01丨直连 3
-  - 🇭🇰【亚洲】香港02丨直连 3
-  - 🇭🇰【亚洲】香港03丨直连 3
-  - 🇭🇰【亚洲】香港01丨直连 4
-  - 🇭🇰【亚洲】香港02丨直连 4
-  - 🇭🇰【亚洲】香港03丨直连 4
-  - 🇭🇰【亚洲】香港01丨直连 5
-  - 🇭🇰【亚洲】香港02丨直连 5
-  - 🇭🇰【亚洲】香港03丨直连 5
-  - 🇭🇰【亚洲】香港01丨直连 6
-  - 🇭🇰【亚洲】香港02丨直连 6
-  - 🇭🇰【亚洲】香港03丨直连 6
-  - 🇭🇰【亚洲】香港01丨直连 7
-  - 🇭🇰【亚洲】香港02丨直连 7
-  - 🇭🇰【亚洲】香港03丨直连 7
+  - '优选IPv4_HKG香港_2.33 #4 WS'
+  - '优选IPv4_HKG香港_5.96 #9 WS'
+  - '优选IPv4_HKG香港_3.68 #10 WS'
+  - '优选IPv4_HKG香港_2.82 #11 WS'
+  - '优选IPv4_HKG香港_2.73 #12 WS'
 - name: 🇯🇵 日本自动
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
   proxies:
-  - 🇯🇵 【亚洲】日本02丨直连
-  - 🇯🇵 【亚洲】日本01丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨直连 2
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨直连 3
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨直连 4
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨直连 5
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨直连 6
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨直连 7
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨直连 8
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 8
-  - 🇯🇵【亚洲】日本01丨Vless
-  - 🇯🇵【亚洲】日本01丨Vless 2
-  - 🇯🇵【亚洲】日本01丨Vless 3
-  - 🇯🇵【亚洲】日本01丨Vless 4
-  - 🇯🇵【亚洲】日本01丨Vless 5
-  - 🇯🇵【亚洲】日本01丨Vless 6
-  - 🇯🇵【亚洲】日本01丨Vless 7
-  - 🇯🇵【亚洲】日本01丨Vless 8
+  - DIRECT
 - name: 🇸🇬 新加坡自动
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
   proxies:
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡02丨Vless
-  - 🇸🇬【亚洲】新加坡01丨直连
-  - 🇸🇬【亚洲】新加坡02丨直连
-  - 🇸🇬 【亚洲】新加坡01丨Vless
-  - 🇸🇬 【亚洲】新加坡02丨Vless 2
-  - 🇸🇬【亚洲】新加坡01丨直连 2
-  - 🇸🇬【亚洲】新加坡02丨直连 2
-  - 🇸🇬 【亚洲】新加坡01丨Vless 2
-  - 🇸🇬 【亚洲】新加坡02丨Vless 3
-  - 🇸🇬【亚洲】新加坡01丨直连 3
-  - 🇸🇬【亚洲】新加坡02丨直连 3
-  - 🇸🇬 【亚洲】新加坡01丨Vless 3
-  - 🇸🇬 【亚洲】新加坡02丨Vless 4
-  - 🇸🇬【亚洲】新加坡01丨直连 4
-  - 🇸🇬【亚洲】新加坡02丨直连 4
-  - 🇸🇬 【亚洲】新加坡01丨Vless 4
-  - 🇸🇬 【亚洲】新加坡02丨Vless 5
-  - 🇸🇬【亚洲】新加坡01丨直连 5
-  - 🇸🇬【亚洲】新加坡02丨直连 5
-  - 🇸🇬 【亚洲】新加坡01丨Vless 5
-  - 🇸🇬 【亚洲】新加坡02丨Vless 6
-  - 🇸🇬【亚洲】新加坡01丨直连 6
-  - 🇸🇬【亚洲】新加坡02丨直连 6
-  - 🇸🇬 【亚洲】新加坡01丨Vless 6
-  - 🇸🇬 【亚洲】新加坡02丨Vless 7
-  - 🇸🇬【亚洲】新加坡01丨直连 7
-  - 🇸🇬【亚洲】新加坡02丨直连 7
-  - 🇸🇬 【亚洲】新加坡01丨Vless 7
-  - 🇸🇬 【亚洲】新加坡02丨Vless 8
+  - DIRECT
 - name: 🇺🇸 美国自动
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
   proxies:
-  - 🇺🇸 【北美洲】美国01丨V6【1x】
-  - 🇺🇸 【北美洲】美国02丨V6【1x】
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 8
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 2
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 2
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 3
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 3
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 4
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 4
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 5
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 5
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 6
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 6
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 7
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 7
-  - 🇺🇸【北美洲】美国01原生丨直连【2x】 8
-  - 🇺🇸【北美洲】美国02原生丨直连【2x】 8
+  - DIRECT
 - name: 🌐 其他地区自动
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
   proxies:
-  - 🇰🇷 【亚洲】韩国01三网优化 2x
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 2
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 3
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 4
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 5
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 6
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 7
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 8
-  - ✈️欢迎关注我的频道,❗️
-  - ✈️徐胖虎资源社,❗️
-  - ✈️https://t.me/xph_fx,❗️
-  - ✈️如遇不可用请更新订阅,❗️
-  - ✈️置顶广告投放联系@XphyBot,❗️
-  - ✈️更新日期：2026-12-13,❗️
+  - 💬欢迎关注我的频道,❗️
+  - 💬徐胖虎资源社,❗️
+  - 💬https://t.me/xph_fx,❗️
+  - 💬如遇不可用请更新订阅,❗️
+  - 💬置顶广告投放联系@XphyBot,❗️
+  - '优选IPv6_SEA西雅图_7.03 #5 WS'
+  - '优选IPv6_SEA西雅图_6.62 #6 WS'
+  - '优选IPv6_SEA西雅图_6.89 #7 WS'
+  - '优选IPv6_SEA西雅图_6.48 #8 WS'
+  - '优选IPv6_SJC圣何塞_5.54 #13 WS'
+  - '优选IPv6_SEA西雅图_5.49 #14 WS'
+  - '优选IPv6_SEA西雅图_5.18 #15 WS'
+  - '优选IPv6_SEA西雅图_5.18 #16 WS'
 - name: 🌍 国外媒体
   type: select
   proxies:
   - 🚀 节点选择
   - ♻️ 自动选择
   - 🎯 全球直连
-  - 🇯🇵 【亚洲】日本02丨直连
-  - 🇰🇷 【亚洲】韩国01三网优化 2x
-  - 🇭🇰 【亚洲】香港01丨V6【1x】
-  - 🇭🇰 【亚洲】香港02丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】
-  - 🇯🇵 【亚洲】日本01丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨V6【1x】
-  - 🇺🇸 【北美洲】美国01丨V6【1x】
-  - 🇺🇸 【北美洲】美国02丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨直连 2
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 2
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 2
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨直连 3
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 3
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 3
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨直连 4
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 4
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 4
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨直连 5
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 5
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 5
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨直连 6
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 6
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 6
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨直连 7
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 7
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 7
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨直连 8
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 8
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 8
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 8
 - name: 📲 电报信息
   type: select
   proxies:
   - 🚀 节点选择
   - 🎯 全球直连
-  - 🇯🇵 【亚洲】日本02丨直连
-  - 🇰🇷 【亚洲】韩国01三网优化 2x
-  - 🇭🇰 【亚洲】香港01丨V6【1x】
-  - 🇭🇰 【亚洲】香港02丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】
-  - 🇯🇵 【亚洲】日本01丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨V6【1x】
-  - 🇺🇸 【北美洲】美国01丨V6【1x】
-  - 🇺🇸 【北美洲】美国02丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨直连 2
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 2
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 2
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨直连 3
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 3
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 3
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨直连 4
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 4
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 4
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨直连 5
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 5
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 5
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨直连 6
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 6
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 6
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨直连 7
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 7
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 7
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨直连 8
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 8
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 8
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 8
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
   - 🎯 全球直连
   - 🚀 节点选择
-  - 🇯🇵 【亚洲】日本02丨直连
-  - 🇰🇷 【亚洲】韩国01三网优化 2x
-  - 🇭🇰 【亚洲】香港01丨V6【1x】
-  - 🇭🇰 【亚洲】香港02丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】
-  - 🇯🇵 【亚洲】日本01丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨V6【1x】
-  - 🇺🇸 【北美洲】美国01丨V6【1x】
-  - 🇺🇸 【北美洲】美国02丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨直连 2
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 2
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 2
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨直连 3
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 3
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 3
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨直连 4
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 4
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 4
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨直连 5
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 5
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 5
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨直连 6
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 6
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 6
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨直连 7
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 7
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 7
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨直连 8
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 8
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 8
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 8
 - name: 🍎 苹果服务
   type: select
   proxies:
   - 🚀 节点选择
   - 🎯 全球直连
-  - 🇯🇵 【亚洲】日本02丨直连
-  - 🇰🇷 【亚洲】韩国01三网优化 2x
-  - 🇭🇰 【亚洲】香港01丨V6【1x】
-  - 🇭🇰 【亚洲】香港02丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】
-  - 🇯🇵 【亚洲】日本01丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨V6【1x】
-  - 🇺🇸 【北美洲】美国01丨V6【1x】
-  - 🇺🇸 【北美洲】美国02丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨直连 2
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 2
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 2
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨直连 3
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 3
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 3
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨直连 4
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 4
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 4
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨直连 5
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 5
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 5
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨直连 6
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 6
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 6
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨直连 7
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 7
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 7
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨直连 8
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 8
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 8
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 8
 - name: 📢 谷歌FCM
   type: select
   proxies:
   - 🚀 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
-  - 🇯🇵 【亚洲】日本02丨直连
-  - 🇰🇷 【亚洲】韩国01三网优化 2x
-  - 🇭🇰 【亚洲】香港01丨V6【1x】
-  - 🇭🇰 【亚洲】香港02丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】
-  - 🇯🇵 【亚洲】日本01丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨V6【1x】
-  - 🇺🇸 【北美洲】美国01丨V6【1x】
-  - 🇺🇸 【北美洲】美国02丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨直连 2
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 2
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 2
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨直连 3
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 3
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 3
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨直连 4
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 4
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 4
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨直连 5
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 5
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 5
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨直连 6
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 6
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 6
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨直连 7
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 7
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 7
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨直连 8
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 8
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 8
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 8
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -2563,86 +335,6 @@ proxy-groups:
   - 🚀 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
-  - 🇯🇵 【亚洲】日本02丨直连
-  - 🇰🇷 【亚洲】韩国01三网优化 2x
-  - 🇭🇰 【亚洲】香港01丨V6【1x】
-  - 🇭🇰 【亚洲】香港02丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】
-  - 🇯🇵 【亚洲】日本01丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨V6【1x】
-  - 🇺🇸 【北美洲】美国01丨V6【1x】
-  - 🇺🇸 【北美洲】美国02丨V6【1x】
-  - 🇯🇵 【亚洲】日本02丨直连 2
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 2
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 2
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 2
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 2
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 2
-  - 🇯🇵 【亚洲】日本02丨直连 3
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 3
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 3
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 3
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 3
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 3
-  - 🇯🇵 【亚洲】日本02丨直连 4
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 4
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 4
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 4
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 4
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 4
-  - 🇯🇵 【亚洲】日本02丨直连 5
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 5
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 5
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 5
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 5
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 5
-  - 🇯🇵 【亚洲】日本02丨直连 6
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 6
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 6
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 6
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 6
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 6
-  - 🇯🇵 【亚洲】日本02丨直连 7
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 7
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 7
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 7
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 7
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 7
-  - 🇯🇵 【亚洲】日本02丨直连 8
-  - 🇰🇷 【亚洲】韩国01三网优化 2x 8
-  - 🇭🇰 【亚洲】香港01丨V6【1x】 8
-  - 🇭🇰 【亚洲】香港02丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡01丨V6【1x】 8
-  - 🇸🇬 【亚洲】新加坡02丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本01丨V6【1x】 8
-  - 🇯🇵 【亚洲】日本02丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国01丨V6【1x】 8
-  - 🇺🇸 【北美洲】美国02丨V6【1x】 8
 rules:
 - DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连
 - DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连
@@ -2729,6 +421,7 @@ rules:
 - DOMAIN-KEYWORD,guanggao,🛑 全球拦截
 - DOMAIN-KEYWORD,omgmta,🛑 全球拦截
 - DOMAIN-KEYWORD,omniture,🛑 全球拦截
+- DOMAIN-KEYWORD,openx,🛑 全球拦截
 - DOMAIN-KEYWORD,partnerad,🛑 全球拦截
 - DOMAIN-KEYWORD,pingfore,🛑 全球拦截
 - DOMAIN-KEYWORD,socdm,🛑 全球拦截
@@ -3040,6 +733,7 @@ rules:
 - DOMAIN-SUFFIX,switchadhub.com,🛑 全球拦截
 - DOMAIN-SUFFIX,sycbbs.com,🛑 全球拦截
 - DOMAIN-SUFFIX,synacast.com,🛑 全球拦截
+- DOMAIN-SUFFIX,sysdig.com,🛑 全球拦截
 - DOMAIN-SUFFIX,talkingdata.com,🛑 全球拦截
 - DOMAIN-SUFFIX,talkingdata.net,🛑 全球拦截
 - DOMAIN-SUFFIX,tansuotv.com,🛑 全球拦截
@@ -3236,9 +930,6 @@ rules:
 - DOMAIN-SUFFIX,nend.net,🛑 全球拦截
 - DOMAIN-SUFFIX,netshelter.net,🛑 全球拦截
 - DOMAIN-SUFFIX,nexage.com,🛑 全球拦截
-- DOMAIN-SUFFIX,openx.net,🛑 全球拦截
-- DOMAIN-SUFFIX,openxenterprise.com,🛑 全球拦截
-- DOMAIN-SUFFIX,openxmarket.asia,🛑 全球拦截
 - DOMAIN-SUFFIX,owneriq.net,🛑 全球拦截
 - DOMAIN-SUFFIX,pixels.asia,🛑 全球拦截
 - DOMAIN-SUFFIX,plista.com,🛑 全球拦截
@@ -4318,23 +2009,23 @@ rules:
 - DOMAIN-SUFFIX,tralog.ganji.com,🍃 应用净化
 - DOMAIN-SUFFIX,up.qingdaonews.com,🍃 应用净化
 - DOMAIN,alt1-mtalk.google.com,📢 谷歌FCM
-- DOMAIN,alt1.mobile-gtalk.l.google.com,📢 谷歌FCM
 - DOMAIN,alt2-mtalk.google.com,📢 谷歌FCM
-- DOMAIN,alt2.mobile-gtalk.l.google.com,📢 谷歌FCM
 - DOMAIN,alt3-mtalk.google.com,📢 谷歌FCM
-- DOMAIN,alt3.mobile-gtalk.l.google.com,📢 谷歌FCM
 - DOMAIN,alt4-mtalk.google.com,📢 谷歌FCM
-- DOMAIN,alt4.mobile-gtalk.l.google.com,📢 谷歌FCM
 - DOMAIN,alt5-mtalk.google.com,📢 谷歌FCM
-- DOMAIN,alt5.mobile-gtalk.l.google.com,📢 谷歌FCM
 - DOMAIN,alt6-mtalk.google.com,📢 谷歌FCM
-- DOMAIN,alt6.mobile-gtalk.l.google.com,📢 谷歌FCM
 - DOMAIN,alt7-mtalk.google.com,📢 谷歌FCM
-- DOMAIN,alt7.mobile-gtalk.l.google.com,📢 谷歌FCM
 - DOMAIN,alt8-mtalk.google.com,📢 谷歌FCM
+- DOMAIN,mtalk.google.com,📢 谷歌FCM
+- DOMAIN,alt1.mobile-gtalk.l.google.com,📢 谷歌FCM
+- DOMAIN,alt2.mobile-gtalk.l.google.com,📢 谷歌FCM
+- DOMAIN,alt3.mobile-gtalk.l.google.com,📢 谷歌FCM
+- DOMAIN,alt4.mobile-gtalk.l.google.com,📢 谷歌FCM
+- DOMAIN,alt5.mobile-gtalk.l.google.com,📢 谷歌FCM
+- DOMAIN,alt6.mobile-gtalk.l.google.com,📢 谷歌FCM
+- DOMAIN,alt7.mobile-gtalk.l.google.com,📢 谷歌FCM
 - DOMAIN,alt8.mobile-gtalk.l.google.com,📢 谷歌FCM
 - DOMAIN,mobile-gtalk.l.google.com,📢 谷歌FCM
-- DOMAIN,mtalk.google.com,📢 谷歌FCM
 - IP-CIDR,64.233.177.188/32,📢 谷歌FCM,no-resolve
 - IP-CIDR,64.233.186.188/32,📢 谷歌FCM,no-resolve
 - IP-CIDR,64.233.187.188/32,📢 谷歌FCM,no-resolve
@@ -4394,7 +2085,6 @@ rules:
 - DOMAIN,dl.steam.clngaa.com,🎯 全球直连
 - DOMAIN,dl.steam.ksyna.com,🎯 全球直连
 - DOMAIN,dota2.wmsj.cn,🎯 全球直连
-- DOMAIN,gstore.val.manlaxy.com,🎯 全球直连
 - DOMAIN,st.dl.bscstorage.net,🎯 全球直连
 - DOMAIN,st.dl.eccdnx.com,🎯 全球直连
 - DOMAIN,st.dl.pinyuncloud.com,🎯 全球直连
@@ -4530,6 +2220,53 @@ rules:
 - IP-CIDR6,2001:b28:f23f::/48,📲 电报信息,no-resolve
 - DOMAIN-SUFFIX,edgedatg.com,🌍 国外媒体
 - DOMAIN-SUFFIX,go.com,🌍 国外媒体
+- DOMAIN-KEYWORD,anthropic,🌍 国外媒体
+- DOMAIN-KEYWORD,claude,🌍 国外媒体
+- DOMAIN-KEYWORD,openai,🌍 国外媒体
+- DOMAIN,ai.google.dev,🌍 国外媒体
+- DOMAIN,aistudio.google.com,🌍 国外媒体
+- DOMAIN,api.githubcopilot.com,🌍 国外媒体
+- DOMAIN,api.groq.com,🌍 国外媒体
+- DOMAIN,api.together.xyz,🌍 国外媒体
+- DOMAIN,bard.google.com,🌍 国外媒体
+- DOMAIN,console.groq.com,🌍 国外媒体
+- DOMAIN,copilot-proxy.githubusercontent.com,🌍 国外媒体
+- DOMAIN,gemini.google.com,🌍 国外媒体
+- DOMAIN,generativelanguage.googleapis.com,🌍 国外媒体
+- DOMAIN,notebooklm.google.com,🌍 国外媒体
+- DOMAIN,sydney.bing.com,🌍 国外媒体
+- DOMAIN-SUFFIX,ai.azure.com,🌍 国外媒体
+- DOMAIN-SUFFIX,anthropic.com,🌍 国外媒体
+- DOMAIN-SUFFIX,auth0.com,🌍 国外媒体
+- DOMAIN-SUFFIX,bard.google.com,🌍 国外媒体
+- DOMAIN-SUFFIX,chatgpt.com,🌍 国外媒体
+- DOMAIN-SUFFIX,claude.ai,🌍 国外媒体
+- DOMAIN-SUFFIX,claude.com,🌍 国外媒体
+- DOMAIN-SUFFIX,claudeusercontent.com,🌍 国外媒体
+- DOMAIN-SUFFIX,client-api.arkoselabs.com,🌍 国外媒体
+- DOMAIN-SUFFIX,copilot.cloud.microsoft,🌍 国外媒体
+- DOMAIN-SUFFIX,copilot.microsoft.com,🌍 国外媒体
+- DOMAIN-SUFFIX,cursor.com,🌍 国外媒体
+- DOMAIN-SUFFIX,cursor.sh,🌍 国外媒体
+- DOMAIN-SUFFIX,events.statsigapi.net,🌍 国外媒体
+- DOMAIN-SUFFIX,featuregates.org,🌍 国外媒体
+- DOMAIN-SUFFIX,gemini.google.com,🌍 国外媒体
+- DOMAIN-SUFFIX,grazie.ai,🌍 国外媒体
+- DOMAIN-SUFFIX,grazie.aws.intellij.net,🌍 国外媒体
+- DOMAIN-SUFFIX,identrust.com,🌍 国外媒体
+- DOMAIN-SUFFIX,intercom.io,🌍 国外媒体
+- DOMAIN-SUFFIX,intercomcdn.com,🌍 国外媒体
+- DOMAIN-SUFFIX,jetbrains.ai,🌍 国外媒体
+- DOMAIN-SUFFIX,makersuite.google.com,🌍 国外媒体
+- DOMAIN-SUFFIX,meta.ai,🌍 国外媒体
+- DOMAIN-SUFFIX,mistral.ai,🌍 国外媒体
+- DOMAIN-SUFFIX,oaistatic.com,🌍 国外媒体
+- DOMAIN-SUFFIX,oaiusercontent.com,🌍 国外媒体
+- DOMAIN-SUFFIX,openai.com,🌍 国外媒体
+- DOMAIN-SUFFIX,openaiapi-site.azureedge.net,🌍 国外媒体
+- DOMAIN-SUFFIX,perplexity.ai,🌍 国外媒体
+- DOMAIN-SUFFIX,sora.com,🌍 国外媒体
+- DOMAIN-SUFFIX,x.ai,🌍 国外媒体
 - DOMAIN-KEYWORD,abematv.akamaized.net,🌍 国外媒体
 - DOMAIN-SUFFIX,abema.io,🌍 国外媒体
 - DOMAIN-SUFFIX,abema.tv,🌍 国外媒体
@@ -4766,6 +2503,22 @@ rules:
 - DOMAIN-SUFFIX,olevod.io,🌍 国外媒体
 - DOMAIN-SUFFIX,olevod.tv,🌍 国外媒体
 - DOMAIN-SUFFIX,olevodtv.com,🌍 国外媒体
+- DOMAIN-KEYWORD,openai,🌍 国外媒体
+- DOMAIN-SUFFIX,auth0.com,🌍 国外媒体
+- DOMAIN-SUFFIX,challenges.cloudflare.com,🌍 国外媒体
+- DOMAIN-SUFFIX,chatgpt.com,🌍 国外媒体
+- DOMAIN-SUFFIX,client-api.arkoselabs.com,🌍 国外媒体
+- DOMAIN-SUFFIX,events.statsigapi.net,🌍 国外媒体
+- DOMAIN-SUFFIX,featuregates.org,🌍 国外媒体
+- DOMAIN-SUFFIX,identrust.com,🌍 国外媒体
+- DOMAIN-SUFFIX,intercom.io,🌍 国外媒体
+- DOMAIN-SUFFIX,intercomcdn.com,🌍 国外媒体
+- DOMAIN-SUFFIX,oaistatic.com,🌍 国外媒体
+- DOMAIN-SUFFIX,oaiusercontent.com,🌍 国外媒体
+- DOMAIN-SUFFIX,openai.com,🌍 国外媒体
+- DOMAIN-SUFFIX,openaiapi-site.azureedge.net,🌍 国外媒体
+- DOMAIN-SUFFIX,sentry.io,🌍 国外媒体
+- DOMAIN-SUFFIX,stripe.com,🌍 国外媒体
 - DOMAIN-SUFFIX,pbs.org,🌍 国外媒体
 - DOMAIN-SUFFIX,pandora.com,🌍 国外媒体
 - DOMAIN-SUFFIX,phncdn.com,🌍 国外媒体
@@ -4775,7 +2528,6 @@ rules:
 - DOMAIN-SUFFIX,qobuz.com,🌍 国外媒体
 - DOMAIN-SUFFIX,p-cdn.us,🌍 国外媒体
 - DOMAIN-SUFFIX,sndcdn.com,🌍 国外媒体
-- DOMAIN-SUFFIX,soundcloud.cloud,🌍 国外媒体
 - DOMAIN-SUFFIX,soundcloud.com,🌍 国外媒体
 - DOMAIN-KEYWORD,-spotify-,🌍 国外媒体
 - DOMAIN-KEYWORD,spotify.com,🌍 国外媒体
@@ -4994,61 +2746,6 @@ rules:
 - DOMAIN-SUFFIX,vimeo.com,🚀 节点选择
 - DOMAIN-SUFFIX,vine.co,🚀 节点选择
 - DOMAIN-SUFFIX,vox-cdn.com,🚀 节点选择
-- DOMAIN,ai.google.dev,🚀 节点选择
-- DOMAIN,aistudio.google.com,🚀 节点选择
-- DOMAIN,api.githubcopilot.com,🚀 节点选择
-- DOMAIN,api.groq.com,🚀 节点选择
-- DOMAIN,api.together.xyz,🚀 节点选择
-- DOMAIN,bard.google.com,🚀 节点选择
-- DOMAIN,console.groq.com,🚀 节点选择
-- DOMAIN,copilot-proxy.githubusercontent.com,🚀 节点选择
-- DOMAIN,gemini.google.com,🚀 节点选择
-- DOMAIN,geminiweb-pa.clients.google.com,🚀 节点选择
-- DOMAIN,geminiweb-pa.clients6.google.com,🚀 节点选择
-- DOMAIN,generativelanguage.googleapis.com,🚀 节点选择
-- DOMAIN,notebooklm-pa.googleapis.com,🚀 节点选择
-- DOMAIN,notebooklm.google.com,🚀 节点选择
-- DOMAIN,sydney.bing.com,🚀 节点选择
-- DOMAIN-KEYWORD,anthropic,🚀 节点选择
-- DOMAIN-KEYWORD,antigravity,🚀 节点选择
-- DOMAIN-KEYWORD,claude,🚀 节点选择
-- DOMAIN-KEYWORD,openai,🚀 节点选择
-- DOMAIN-SUFFIX,ai.azure.com,🚀 节点选择
-- DOMAIN-SUFFIX,anthropic.com,🚀 节点选择
-- DOMAIN-SUFFIX,auth0.com,🚀 节点选择
-- DOMAIN-SUFFIX,bard.google.com,🚀 节点选择
-- DOMAIN-SUFFIX,chatgpt.com,🚀 节点选择
-- DOMAIN-SUFFIX,clau.de,🚀 节点选择
-- DOMAIN-SUFFIX,claude.ai,🚀 节点选择
-- DOMAIN-SUFFIX,claude.com,🚀 节点选择
-- DOMAIN-SUFFIX,claudeusercontent.com,🚀 节点选择
-- DOMAIN-SUFFIX,client-api.arkoselabs.com,🚀 节点选择
-- DOMAIN-SUFFIX,copilot.cloud.microsoft,🚀 节点选择
-- DOMAIN-SUFFIX,copilot.microsoft.com,🚀 节点选择
-- DOMAIN-SUFFIX,cursor.com,🚀 节点选择
-- DOMAIN-SUFFIX,cursor.sh,🚀 节点选择
-- DOMAIN-SUFFIX,events.statsigapi.net,🚀 节点选择
-- DOMAIN-SUFFIX,featuregates.org,🚀 节点选择
-- DOMAIN-SUFFIX,gemini.google.com,🚀 节点选择
-- DOMAIN-SUFFIX,grazie.ai,🚀 节点选择
-- DOMAIN-SUFFIX,grazie.aws.intellij.net,🚀 节点选择
-- DOMAIN-SUFFIX,grok.com,🚀 节点选择
-- DOMAIN-SUFFIX,identrust.com,🚀 节点选择
-- DOMAIN-SUFFIX,intercom.io,🚀 节点选择
-- DOMAIN-SUFFIX,intercomcdn.com,🚀 节点选择
-- DOMAIN-SUFFIX,jetbrains.ai,🚀 节点选择
-- DOMAIN-SUFFIX,makersuite.google.com,🚀 节点选择
-- DOMAIN-SUFFIX,meta.ai,🚀 节点选择
-- DOMAIN-SUFFIX,mistral.ai,🚀 节点选择
-- DOMAIN-SUFFIX,notebooklm.google,🚀 节点选择
-- DOMAIN-SUFFIX,notebooklm.google.com,🚀 节点选择
-- DOMAIN-SUFFIX,oaistatic.com,🚀 节点选择
-- DOMAIN-SUFFIX,oaiusercontent.com,🚀 节点选择
-- DOMAIN-SUFFIX,openai.com,🚀 节点选择
-- DOMAIN-SUFFIX,openaiapi-site.azureedge.net,🚀 节点选择
-- DOMAIN-SUFFIX,perplexity.ai,🚀 节点选择
-- DOMAIN-SUFFIX,sora.com,🚀 节点选择
-- DOMAIN-SUFFIX,x.ai,🚀 节点选择
 - DOMAIN-SUFFIX,amazon.co.jp,🚀 节点选择
 - DOMAIN-SUFFIX,amazon.com,🚀 节点选择
 - DOMAIN-SUFFIX,amazonaws.com,🚀 节点选择
@@ -5198,23 +2895,8 @@ rules:
 - IP-CIDR,119.235.236.0/23,🚀 节点选择,no-resolve
 - IP-CIDR,147.92.128.0/17,🚀 节点选择,no-resolve
 - IP-CIDR,203.104.128.0/19,🚀 节点选择,no-resolve
-- DOMAIN-KEYWORD,openai,🚀 节点选择
-- DOMAIN-SUFFIX,auth0.com,🚀 节点选择
-- DOMAIN-SUFFIX,challenges.cloudflare.com,🚀 节点选择
-- DOMAIN-SUFFIX,chatgpt.com,🚀 节点选择
-- DOMAIN-SUFFIX,client-api.arkoselabs.com,🚀 节点选择
-- DOMAIN-SUFFIX,events.statsigapi.net,🚀 节点选择
-- DOMAIN-SUFFIX,featuregates.org,🚀 节点选择
-- DOMAIN-SUFFIX,identrust.com,🚀 节点选择
-- DOMAIN-SUFFIX,intercom.io,🚀 节点选择
-- DOMAIN-SUFFIX,intercomcdn.com,🚀 节点选择
-- DOMAIN-SUFFIX,oaistatic.com,🚀 节点选择
-- DOMAIN-SUFFIX,oaiusercontent.com,🚀 节点选择
 - DOMAIN-SUFFIX,openai.com,🚀 节点选择
-- DOMAIN-SUFFIX,openaiapi-site.azureedge.net,🚀 节点选择
-- DOMAIN-SUFFIX,sentry.io,🚀 节点选择
-- DOMAIN-SUFFIX,sora.com,🚀 节点选择
-- DOMAIN-SUFFIX,stripe.com,🚀 节点选择
+- DOMAIN-SUFFIX,challenges.cloudflare.com,🚀 节点选择
 - DOMAIN-KEYWORD,1drv,🚀 节点选择
 - DOMAIN-KEYWORD,onedrive,🚀 节点选择
 - DOMAIN-KEYWORD,skydrive,🚀 节点选择
@@ -5268,6 +2950,7 @@ rules:
 - DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择
 - DOMAIN-SUFFIX,steamgames.com,🚀 节点选择
 - DOMAIN-SUFFIX,steampowered.com,🚀 节点选择
+- DOMAIN-SUFFIX,steamserver.net,🚀 节点选择
 - DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择
 - DOMAIN-SUFFIX,steamstat.us,🚀 节点选择
 - DOMAIN,steambroadcast.akamaized.net,🚀 节点选择
@@ -5653,7 +3336,6 @@ rules:
 - DOMAIN,wmsjsteam.com,🎯 全球直连
 - DOMAIN,dl.steam.clngaa.com,🎯 全球直连
 - DOMAIN,dl.steam.ksyna.com,🎯 全球直连
-- DOMAIN,gstore.val.manlaxy.com,🎯 全球直连
 - DOMAIN,st.dl.bscstorage.net,🎯 全球直连
 - DOMAIN,st.dl.eccdnx.com,🎯 全球直连
 - DOMAIN,st.dl.pinyuncloud.com,🎯 全球直连
@@ -5662,7 +3344,6 @@ rules:
 - DOMAIN,steampowered.com.8686c.com,🎯 全球直连
 - DOMAIN,steamstatic.com.8686c.com,🎯 全球直连
 - DOMAIN-SUFFIX,foxmail.com,🎯 全球直连
-- DOMAIN-SUFFIX,gcloudsvcs.com,🎯 全球直连
 - DOMAIN-SUFFIX,gtimg.com,🎯 全球直连
 - DOMAIN-SUFFIX,idqqimg.com,🎯 全球直连
 - DOMAIN-SUFFIX,igamecj.com,🎯 全球直连
@@ -5973,12 +3654,6 @@ rules:
 - DOMAIN-SUFFIX,zhuihd.com,🎯 全球直连
 - DOMAIN-SUFFIX,cmbchina.com,🎯 全球直连
 - DOMAIN-SUFFIX,95516.com,🎯 全球直连
-- DOMAIN,cn.download.nvidia.com,🎯 全球直连
-- DOMAIN-SUFFIX,made-in-china.com,🎯 全球直连
-- DOMAIN-SUFFIX,micstatic.com,🎯 全球直连
-- DOMAIN-SUFFIX,focuschina.com,🎯 全球直连
-- DOMAIN-SUFFIX,vemic.com,🎯 全球直连
-- DOMAIN-SUFFIX,trademessenger.com,🎯 全球直连
 - IP-CIDR,8.128.0.0/10,🎯 全球直连,no-resolve
 - IP-CIDR,8.209.32.0/22,🎯 全球直连,no-resolve
 - IP-CIDR,8.209.40.0/21,🎯 全球直连,no-resolve
