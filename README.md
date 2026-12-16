@@ -48,20 +48,20 @@ Nodal 当前提供以下能力：
 GitHub Pages 地址为：
 
 ```text
-https://jettking.github.io/Nodal/
+https://YOUR_ROTATED_SUBSCRIPTION_URL/Nodal/
 ```
 
 每个源文件对应一个同名 YAML 文件。当前示例地址如下：
 
 ```text
-https://jettking.github.io/Nodal/vpn.yaml
-https://jettking.github.io/Nodal/HYL001.yaml
-https://jettking.github.io/Nodal/FYH002.yaml
-https://jettking.github.io/Nodal/WXY003.yaml
-https://jettking.github.io/Nodal/LXS004.yaml
-https://jettking.github.io/Nodal/WXQ005.yaml
-https://jettking.github.io/Nodal/HMQ006.yaml
-https://jettking.github.io/Nodal/XPH007.yaml
+https://YOUR_ROTATED_SUBSCRIPTION_URL_1/Nodal/vpn.yaml
+https://YOUR_ROTATED_SUBSCRIPTION_URL_2/Nodal/HYL001.yaml
+https://YOUR_ROTATED_SUBSCRIPTION_URL_3/Nodal/FYH002.yaml
+https://YOUR_ROTATED_SUBSCRIPTION_URL_4/Nodal/WXY003.yaml
+https://YOUR_ROTATED_SUBSCRIPTION_URL_5/Nodal/LXS004.yaml
+https://YOUR_ROTATED_SUBSCRIPTION_URL_6/Nodal/WXQ005.yaml
+https://YOUR_ROTATED_SUBSCRIPTION_URL_7/Nodal/HMQ006.yaml
+https://YOUR_ROTATED_SUBSCRIPTION_URL_8/Nodal/XPH007.yaml
 ```
 
 地址列表统一按“`vpn` 第一，其余文件名中的数字编号升序”排列，即 `001 → 002 → 003 → 004 → 005 → 006 → 007`。
@@ -202,7 +202,7 @@ NEW001.yaml
 线上地址为：
 
 ```text
-https://jettking.github.io/Nodal/NEW001.yaml
+https://YOUR_ROTATED_SUBSCRIPTION_URL_1/Nodal/NEW001.yaml
 ```
 
 不需要手动修改 `convert.yml` 中的源列表。
