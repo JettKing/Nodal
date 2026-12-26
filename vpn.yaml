@@ -5,150 +5,422 @@ mode: Rule
 log-level: info
 external-controller: :9090
 proxies:
-- name: 💬欢迎关注我的频道,❗️
+- name: https://t.me/xph_fx,❗️
+  server: cdn.tzpro.xyz
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇸🇬 新加坡·优选IP-22.T
+  server: bestcf.030101.xyz
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇸🇬 新加坡·优选IP-07.T
+  server: cf.0sm.com
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇸🇬 新加坡·优选IP-02.T
+  server: speed.marisalnc.com
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇺🇸 美国-04.T
+  server: 193.17.180.221
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇭🇰 香港-03.T
+  server: 45.221.114.16
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇸🇬 新加坡·优选IP-08.T
+  server: cf.090227.xyz
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇯🇵 日本-03.T
+  server: 198.13.59.163
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇸🇬 新加坡-01.T
+  server: 152.42.232.186
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇸🇬 新加坡·优选IP-24.T
+  server: fn.130519.xyz
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇸🇬 新加坡·优选IP-13.T
+  server: cnamefuckxxs.yuchen.icu
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇺🇸 美国-03.T
+  server: 166.88.33.147
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇸🇬 新加坡·优选IP-14.T
+  server: cloudflare-ip.mofashi.ltd
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇸🇬 新加坡·优选IP-01.T
+  server: cloudflare.182682.xyz
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇰🇷 韩国-04.T
+  server: 141.164.44.60
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇭🇰 香港-01.T
+  server: 45.149.186.133
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇸🇬 新加坡·优选IP-23.T
+  server: cdns.doon.eu.org
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇸🇬 新加坡·优选IP-06.T
+  server: cfip.cfcdn.vip
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇭🇰 香港-02.T
+  server: 122.10.119.252
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇯🇵 日本-01.T
+  server: 138.2.41.8
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇰🇷 韩国-01.T
+  server: 64.110.82.71
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇸🇬 新加坡·优选IP-25.T
+  server: saas.sin.fan
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇸🇬 新加坡·优选IP-20.T
+  server: cf.877771.xyz
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇸🇬 新加坡-04.T
+  server: 172.236.132.46
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🇸🇬 新加坡·优选IP-12.T
+  server: cfip.1323123.xyz
+  port: 443
+  type: trojan
+  password: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  sni: cfxboard-e6v.pages.dev
+  skip-cert-verify: false
+  udp: true
+- name: 🛜欢迎关注我的频道,❗️
   type: vless
-  server: time.is
+  server: cf.0sm.com
   port: 443
   udp: true
-  uuid: :f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: :97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
-- name: 💬徐胖虎资源社,❗️
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 🛜徐胖虎资源社,❗️
   type: vless
-  server: ip.sb
+  server: 45.221.114.16
   port: 443
   udp: true
-  uuid: :f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: :97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
-- name: 💬https://t.me/xph_fx,❗️
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 🛜如遇不可用请更新订阅,❗️
   type: vless
-  server: 172.66.206.53
+  server: 45.149.186.133
   port: 443
   udp: true
-  uuid: :f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: :97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
-- name: 💬如遇不可用请更新订阅,❗️
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 🛜置顶广告投放联系@XphyBot,❗️
   type: vless
-  server: 104.19.158.134
+  server: 140.115.53.51
   port: 443
   udp: true
-  uuid: :f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: :97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
-- name: 💬置顶广告投放联系@XphyBot,❗️
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 新加坡·优选IP-23
   type: vless
-  server: 104.17.219.210
+  server: cdns.doon.eu.org
   port: 443
   udp: true
-  uuid: :f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
-- name: '优选IPv4_HKG香港_2.33 #4 WS'
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 新加坡·优选IP-01
   type: vless
-  server: 104.18.45.60
+  server: cloudflare.182682.xyz
   port: 443
   udp: true
-  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
-- name: '优选IPv6_SEA西雅图_7.03 #5 WS'
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 日本-03
   type: vless
-  server: '[2606:4700:3035:3a11:def1:faa1:2da2:3f9b]'
+  server: 198.13.59.163
   port: 443
   udp: true
-  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
-- name: '优选IPv6_SEA西雅图_6.62 #6 WS'
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 韩国-01
   type: vless
-  server: '[2606:4700:20:3f05:1824:22b1:5ff5:9901]'
+  server: 64.110.82.71
   port: 443
   udp: true
-  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
-- name: '优选IPv6_SEA西雅图_6.89 #7 WS'
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 新加坡·优选IP-24
   type: vless
-  server: '[2606:4700:3035:9f76:927b:9d08:48cd:340d]'
+  server: fn.130519.xyz
   port: 443
   udp: true
-  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
-- name: '优选IPv6_SEA西雅图_6.48 #8 WS'
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 新加坡·优选IP-14
   type: vless
-  server: '[2606:4700:20:a018:17dc:339:6830:156d]'
+  server: cloudflare-ip.mofashi.ltd
   port: 443
   udp: true
-  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
-- name: '优选IPv4_HKG香港_5.96 #9 WS'
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 香港-02
   type: vless
-  server: 172.66.138.101
+  server: 122.10.119.252
   port: 443
   udp: true
-  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
-- name: '优选IPv4_HKG香港_3.68 #10 WS'
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 美国-04
   type: vless
-  server: 104.19.33.223
+  server: 193.17.180.221
   port: 443
   udp: true
-  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
-- name: '优选IPv4_HKG香港_2.82 #11 WS'
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 新加坡·优选IP-13
   type: vless
-  server: 104.18.47.114
+  server: cnamefuckxxs.yuchen.icu
   port: 443
   udp: true
-  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
-- name: '优选IPv4_HKG香港_2.73 #12 WS'
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 美国-03
   type: vless
-  server: 104.17.184.139
+  server: 166.88.33.147
   port: 443
   udp: true
-  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
-- name: '优选IPv6_SJC圣何塞_5.54 #13 WS'
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 新加坡-01
   type: vless
-  server: '[2606:4700:0:df51:cc49:19c4:1e8a:6f3a]'
+  server: 152.42.232.186
   port: 443
   udp: true
-  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
-- name: '优选IPv6_SEA西雅图_5.49 #14 WS'
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 新加坡·优选IP-08
   type: vless
-  server: '[2606:4700:3037:cfc1:ef17:253c:8dbb:36c1]'
+  server: cf.090227.xyz
   port: 443
   udp: true
-  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
-- name: '优选IPv6_SEA西雅图_5.18 #15 WS'
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 新加坡·优选IP-22
   type: vless
-  server: '[2606:4700:20:4292:fec:6adb:aeb7:f0e0]'
+  server: bestcf.030101.xyz
   port: 443
   udp: true
-  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
-- name: '优选IPv6_SEA西雅图_5.18 #16 WS'
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 新加坡·优选IP-25
   type: vless
-  server: '[2606:4700:3035:22d:d76e:1601:6b5e:257c]'
+  server: saas.sin.fan
   port: 443
   udp: true
-  uuid: f6c73652-d5b1-4818-9d99-82e48086ed40
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
   tls: true
-  servername: q20e08sv.pages.dev
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 新加坡·优选IP-20
+  type: vless
+  server: cf.877771.xyz
+  port: 443
+  udp: true
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  tls: true
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 新加坡·优选IP-12
+  type: vless
+  server: cfip.1323123.xyz
+  port: 443
+  udp: true
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  tls: true
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 日本-01
+  type: vless
+  server: 138.2.41.8
+  port: 443
+  udp: true
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  tls: true
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 新加坡-04
+  type: vless
+  server: 172.236.132.46
+  port: 443
+  udp: true
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  tls: true
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 新加坡·优选IP-02
+  type: vless
+  server: speed.marisalnc.com
+  port: 443
+  udp: true
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  tls: true
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
+- name: 韩国-04
+  type: vless
+  server: 141.164.44.60
+  port: 443
+  udp: true
+  uuid: 97bfb446-6316-409f-8443-f1dc2fb916a3
+  tls: true
+  servername: cfxboard-e6v.pages.dev
+  client-fingerprint: chrome
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -156,163 +428,416 @@ proxy-groups:
   - ♻️ 自动选择
   - 🔁 故障切换
   - 🔐 VLESS 自动
+  - 🚀 Trojan 自动
   - 🇭🇰 香港自动
   - 🇯🇵 日本自动
   - 🇸🇬 新加坡自动
   - 🇺🇸 美国自动
   - 🌐 其他地区自动
   - DIRECT
-  - 💬欢迎关注我的频道,❗️
-  - 💬徐胖虎资源社,❗️
-  - 💬https://t.me/xph_fx,❗️
-  - 💬如遇不可用请更新订阅,❗️
-  - 💬置顶广告投放联系@XphyBot,❗️
-  - '优选IPv4_HKG香港_2.33 #4 WS'
-  - '优选IPv6_SEA西雅图_7.03 #5 WS'
-  - '优选IPv6_SEA西雅图_6.62 #6 WS'
-  - '优选IPv6_SEA西雅图_6.89 #7 WS'
-  - '优选IPv6_SEA西雅图_6.48 #8 WS'
-  - '优选IPv4_HKG香港_5.96 #9 WS'
-  - '优选IPv4_HKG香港_3.68 #10 WS'
-  - '优选IPv4_HKG香港_2.82 #11 WS'
-  - '优选IPv4_HKG香港_2.73 #12 WS'
-  - '优选IPv6_SJC圣何塞_5.54 #13 WS'
-  - '优选IPv6_SEA西雅图_5.49 #14 WS'
-  - '优选IPv6_SEA西雅图_5.18 #15 WS'
-  - '优选IPv6_SEA西雅图_5.18 #16 WS'
+  - https://t.me/xph_fx,❗️
+  - 🇸🇬 新加坡·优选IP-22.T
+  - 🇸🇬 新加坡·优选IP-07.T
+  - 🇸🇬 新加坡·优选IP-02.T
+  - 🇺🇸 美国-04.T
+  - 🇭🇰 香港-03.T
+  - 🇸🇬 新加坡·优选IP-08.T
+  - 🇯🇵 日本-03.T
+  - 🇸🇬 新加坡-01.T
+  - 🇸🇬 新加坡·优选IP-24.T
+  - 🇸🇬 新加坡·优选IP-13.T
+  - 🇺🇸 美国-03.T
+  - 🇸🇬 新加坡·优选IP-14.T
+  - 🇸🇬 新加坡·优选IP-01.T
+  - 🇰🇷 韩国-04.T
+  - 🇭🇰 香港-01.T
+  - 🇸🇬 新加坡·优选IP-23.T
+  - 🇸🇬 新加坡·优选IP-06.T
+  - 🇭🇰 香港-02.T
+  - 🇯🇵 日本-01.T
+  - 🇰🇷 韩国-01.T
+  - 🇸🇬 新加坡·优选IP-25.T
+  - 🇸🇬 新加坡·优选IP-20.T
+  - 🇸🇬 新加坡-04.T
+  - 🇸🇬 新加坡·优选IP-12.T
+  - 🛜欢迎关注我的频道,❗️
+  - 🛜徐胖虎资源社,❗️
+  - 🛜如遇不可用请更新订阅,❗️
+  - 🛜置顶广告投放联系@XphyBot,❗️
+  - 新加坡·优选IP-23
+  - 新加坡·优选IP-01
+  - 日本-03
+  - 韩国-01
+  - 新加坡·优选IP-24
+  - 新加坡·优选IP-14
+  - 香港-02
+  - 美国-04
+  - 新加坡·优选IP-13
+  - 美国-03
+  - 新加坡-01
+  - 新加坡·优选IP-08
+  - 新加坡·优选IP-22
+  - 新加坡·优选IP-25
+  - 新加坡·优选IP-20
+  - 新加坡·优选IP-12
+  - 日本-01
+  - 新加坡-04
+  - 新加坡·优选IP-02
+  - 韩国-04
 - name: ♻️ 自动选择
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
   proxies:
-  - DIRECT
-  - 💬欢迎关注我的频道,❗️
-  - 💬徐胖虎资源社,❗️
-  - 💬https://t.me/xph_fx,❗️
-  - 💬如遇不可用请更新订阅,❗️
-  - 💬置顶广告投放联系@XphyBot,❗️
-  - '优选IPv4_HKG香港_2.33 #4 WS'
-  - '优选IPv6_SEA西雅图_7.03 #5 WS'
-  - '优选IPv6_SEA西雅图_6.62 #6 WS'
-  - '优选IPv6_SEA西雅图_6.89 #7 WS'
-  - '优选IPv6_SEA西雅图_6.48 #8 WS'
-  - '优选IPv4_HKG香港_5.96 #9 WS'
-  - '优选IPv4_HKG香港_3.68 #10 WS'
-  - '优选IPv4_HKG香港_2.82 #11 WS'
-  - '优选IPv4_HKG香港_2.73 #12 WS'
-  - '优选IPv6_SJC圣何塞_5.54 #13 WS'
-  - '优选IPv6_SEA西雅图_5.49 #14 WS'
-  - '优选IPv6_SEA西雅图_5.18 #15 WS'
-  - '优选IPv6_SEA西雅图_5.18 #16 WS'
+  - https://t.me/xph_fx,❗️
+  - 🇸🇬 新加坡·优选IP-22.T
+  - 🇸🇬 新加坡·优选IP-07.T
+  - 🇸🇬 新加坡·优选IP-02.T
+  - 🇺🇸 美国-04.T
+  - 🇭🇰 香港-03.T
+  - 🇸🇬 新加坡·优选IP-08.T
+  - 🇯🇵 日本-03.T
+  - 🇸🇬 新加坡-01.T
+  - 🇸🇬 新加坡·优选IP-24.T
+  - 🇸🇬 新加坡·优选IP-13.T
+  - 🇺🇸 美国-03.T
+  - 🇸🇬 新加坡·优选IP-14.T
+  - 🇸🇬 新加坡·优选IP-01.T
+  - 🇰🇷 韩国-04.T
+  - 🇭🇰 香港-01.T
+  - 🇸🇬 新加坡·优选IP-23.T
+  - 🇸🇬 新加坡·优选IP-06.T
+  - 🇭🇰 香港-02.T
+  - 🇯🇵 日本-01.T
+  - 🇰🇷 韩国-01.T
+  - 🇸🇬 新加坡·优选IP-25.T
+  - 🇸🇬 新加坡·优选IP-20.T
+  - 🇸🇬 新加坡-04.T
+  - 🇸🇬 新加坡·优选IP-12.T
+  - 🛜欢迎关注我的频道,❗️
+  - 🛜徐胖虎资源社,❗️
+  - 🛜如遇不可用请更新订阅,❗️
+  - 🛜置顶广告投放联系@XphyBot,❗️
+  - 新加坡·优选IP-23
+  - 新加坡·优选IP-01
+  - 日本-03
+  - 韩国-01
+  - 新加坡·优选IP-24
+  - 新加坡·优选IP-14
+  - 香港-02
+  - 美国-04
+  - 新加坡·优选IP-13
+  - 美国-03
+  - 新加坡-01
+  - 新加坡·优选IP-08
+  - 新加坡·优选IP-22
+  - 新加坡·优选IP-25
+  - 新加坡·优选IP-20
+  - 新加坡·优选IP-12
+  - 日本-01
+  - 新加坡-04
+  - 新加坡·优选IP-02
+  - 韩国-04
 - name: 🔁 故障切换
   type: fallback
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🔐 VLESS 自动
+  - 🚀 Trojan 自动
 - name: 🔐 VLESS 自动
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
   proxies:
-  - 💬欢迎关注我的频道,❗️
-  - 💬徐胖虎资源社,❗️
-  - 💬https://t.me/xph_fx,❗️
-  - 💬如遇不可用请更新订阅,❗️
-  - 💬置顶广告投放联系@XphyBot,❗️
-  - '优选IPv4_HKG香港_2.33 #4 WS'
-  - '优选IPv6_SEA西雅图_7.03 #5 WS'
-  - '优选IPv6_SEA西雅图_6.62 #6 WS'
-  - '优选IPv6_SEA西雅图_6.89 #7 WS'
-  - '优选IPv6_SEA西雅图_6.48 #8 WS'
-  - '优选IPv4_HKG香港_5.96 #9 WS'
-  - '优选IPv4_HKG香港_3.68 #10 WS'
-  - '优选IPv4_HKG香港_2.82 #11 WS'
-  - '优选IPv4_HKG香港_2.73 #12 WS'
-  - '优选IPv6_SJC圣何塞_5.54 #13 WS'
-  - '优选IPv6_SEA西雅图_5.49 #14 WS'
-  - '优选IPv6_SEA西雅图_5.18 #15 WS'
-  - '优选IPv6_SEA西雅图_5.18 #16 WS'
+  - 🛜欢迎关注我的频道,❗️
+  - 🛜徐胖虎资源社,❗️
+  - 🛜如遇不可用请更新订阅,❗️
+  - 🛜置顶广告投放联系@XphyBot,❗️
+  - 新加坡·优选IP-23
+  - 新加坡·优选IP-01
+  - 日本-03
+  - 韩国-01
+  - 新加坡·优选IP-24
+  - 新加坡·优选IP-14
+  - 香港-02
+  - 美国-04
+  - 新加坡·优选IP-13
+  - 美国-03
+  - 新加坡-01
+  - 新加坡·优选IP-08
+  - 新加坡·优选IP-22
+  - 新加坡·优选IP-25
+  - 新加坡·优选IP-20
+  - 新加坡·优选IP-12
+  - 日本-01
+  - 新加坡-04
+  - 新加坡·优选IP-02
+  - 韩国-04
+- name: 🚀 Trojan 自动
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 80
+  proxies:
+  - https://t.me/xph_fx,❗️
+  - 🇸🇬 新加坡·优选IP-22.T
+  - 🇸🇬 新加坡·优选IP-07.T
+  - 🇸🇬 新加坡·优选IP-02.T
+  - 🇺🇸 美国-04.T
+  - 🇭🇰 香港-03.T
+  - 🇸🇬 新加坡·优选IP-08.T
+  - 🇯🇵 日本-03.T
+  - 🇸🇬 新加坡-01.T
+  - 🇸🇬 新加坡·优选IP-24.T
+  - 🇸🇬 新加坡·优选IP-13.T
+  - 🇺🇸 美国-03.T
+  - 🇸🇬 新加坡·优选IP-14.T
+  - 🇸🇬 新加坡·优选IP-01.T
+  - 🇰🇷 韩国-04.T
+  - 🇭🇰 香港-01.T
+  - 🇸🇬 新加坡·优选IP-23.T
+  - 🇸🇬 新加坡·优选IP-06.T
+  - 🇭🇰 香港-02.T
+  - 🇯🇵 日本-01.T
+  - 🇰🇷 韩国-01.T
+  - 🇸🇬 新加坡·优选IP-25.T
+  - 🇸🇬 新加坡·优选IP-20.T
+  - 🇸🇬 新加坡-04.T
+  - 🇸🇬 新加坡·优选IP-12.T
 - name: 🇭🇰 香港自动
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
   proxies:
-  - '优选IPv4_HKG香港_2.33 #4 WS'
-  - '优选IPv4_HKG香港_5.96 #9 WS'
-  - '优选IPv4_HKG香港_3.68 #10 WS'
-  - '优选IPv4_HKG香港_2.82 #11 WS'
-  - '优选IPv4_HKG香港_2.73 #12 WS'
+  - 🇭🇰 香港-03.T
+  - 🇭🇰 香港-01.T
+  - 🇭🇰 香港-02.T
+  - 香港-02
 - name: 🇯🇵 日本自动
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
   proxies:
-  - DIRECT
+  - 🇯🇵 日本-03.T
+  - 🇯🇵 日本-01.T
+  - 日本-03
+  - 日本-01
 - name: 🇸🇬 新加坡自动
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
   proxies:
-  - DIRECT
+  - 🇸🇬 新加坡·优选IP-22.T
+  - 🇸🇬 新加坡·优选IP-07.T
+  - 🇸🇬 新加坡·优选IP-02.T
+  - 🇸🇬 新加坡·优选IP-08.T
+  - 🇸🇬 新加坡-01.T
+  - 🇸🇬 新加坡·优选IP-24.T
+  - 🇸🇬 新加坡·优选IP-13.T
+  - 🇸🇬 新加坡·优选IP-14.T
+  - 🇸🇬 新加坡·优选IP-01.T
+  - 🇸🇬 新加坡·优选IP-23.T
+  - 🇸🇬 新加坡·优选IP-06.T
+  - 🇸🇬 新加坡·优选IP-25.T
+  - 🇸🇬 新加坡·优选IP-20.T
+  - 🇸🇬 新加坡-04.T
+  - 🇸🇬 新加坡·优选IP-12.T
+  - 新加坡·优选IP-23
+  - 新加坡·优选IP-01
+  - 新加坡·优选IP-24
+  - 新加坡·优选IP-14
+  - 新加坡·优选IP-13
+  - 新加坡-01
+  - 新加坡·优选IP-08
+  - 新加坡·优选IP-22
+  - 新加坡·优选IP-25
+  - 新加坡·优选IP-20
+  - 新加坡·优选IP-12
+  - 新加坡-04
+  - 新加坡·优选IP-02
 - name: 🇺🇸 美国自动
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
   proxies:
-  - DIRECT
+  - 🇺🇸 美国-04.T
+  - 🇺🇸 美国-03.T
+  - 美国-04
+  - 美国-03
 - name: 🌐 其他地区自动
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   tolerance: 80
   proxies:
-  - 💬欢迎关注我的频道,❗️
-  - 💬徐胖虎资源社,❗️
-  - 💬https://t.me/xph_fx,❗️
-  - 💬如遇不可用请更新订阅,❗️
-  - 💬置顶广告投放联系@XphyBot,❗️
-  - '优选IPv6_SEA西雅图_7.03 #5 WS'
-  - '优选IPv6_SEA西雅图_6.62 #6 WS'
-  - '优选IPv6_SEA西雅图_6.89 #7 WS'
-  - '优选IPv6_SEA西雅图_6.48 #8 WS'
-  - '优选IPv6_SJC圣何塞_5.54 #13 WS'
-  - '优选IPv6_SEA西雅图_5.49 #14 WS'
-  - '优选IPv6_SEA西雅图_5.18 #15 WS'
-  - '优选IPv6_SEA西雅图_5.18 #16 WS'
+  - https://t.me/xph_fx,❗️
+  - 🇰🇷 韩国-04.T
+  - 🇰🇷 韩国-01.T
+  - 🛜欢迎关注我的频道,❗️
+  - 🛜徐胖虎资源社,❗️
+  - 🛜如遇不可用请更新订阅,❗️
+  - 🛜置顶广告投放联系@XphyBot,❗️
+  - 韩国-01
+  - 韩国-04
 - name: 🌍 国外媒体
   type: select
   proxies:
   - 🚀 节点选择
   - ♻️ 自动选择
   - 🎯 全球直连
+  - https://t.me/xph_fx,❗️
+  - 🇸🇬 新加坡·优选IP-22.T
+  - 🇸🇬 新加坡·优选IP-07.T
+  - 🇸🇬 新加坡·优选IP-02.T
+  - 🇺🇸 美国-04.T
+  - 🇭🇰 香港-03.T
+  - 🇸🇬 新加坡·优选IP-08.T
+  - 🇯🇵 日本-03.T
+  - 🇸🇬 新加坡-01.T
+  - 🇸🇬 新加坡·优选IP-24.T
+  - 🇸🇬 新加坡·优选IP-13.T
+  - 🇺🇸 美国-03.T
+  - 🇸🇬 新加坡·优选IP-14.T
+  - 🇸🇬 新加坡·优选IP-01.T
+  - 🇰🇷 韩国-04.T
+  - 🇭🇰 香港-01.T
+  - 🇸🇬 新加坡·优选IP-23.T
+  - 🇸🇬 新加坡·优选IP-06.T
+  - 🇭🇰 香港-02.T
+  - 🇯🇵 日本-01.T
+  - 🇰🇷 韩国-01.T
+  - 🇸🇬 新加坡·优选IP-25.T
+  - 🇸🇬 新加坡·优选IP-20.T
+  - 🇸🇬 新加坡-04.T
+  - 🇸🇬 新加坡·优选IP-12.T
 - name: 📲 电报信息
   type: select
   proxies:
   - 🚀 节点选择
   - 🎯 全球直连
+  - https://t.me/xph_fx,❗️
+  - 🇸🇬 新加坡·优选IP-22.T
+  - 🇸🇬 新加坡·优选IP-07.T
+  - 🇸🇬 新加坡·优选IP-02.T
+  - 🇺🇸 美国-04.T
+  - 🇭🇰 香港-03.T
+  - 🇸🇬 新加坡·优选IP-08.T
+  - 🇯🇵 日本-03.T
+  - 🇸🇬 新加坡-01.T
+  - 🇸🇬 新加坡·优选IP-24.T
+  - 🇸🇬 新加坡·优选IP-13.T
+  - 🇺🇸 美国-03.T
+  - 🇸🇬 新加坡·优选IP-14.T
+  - 🇸🇬 新加坡·优选IP-01.T
+  - 🇰🇷 韩国-04.T
+  - 🇭🇰 香港-01.T
+  - 🇸🇬 新加坡·优选IP-23.T
+  - 🇸🇬 新加坡·优选IP-06.T
+  - 🇭🇰 香港-02.T
+  - 🇯🇵 日本-01.T
+  - 🇰🇷 韩国-01.T
+  - 🇸🇬 新加坡·优选IP-25.T
+  - 🇸🇬 新加坡·优选IP-20.T
+  - 🇸🇬 新加坡-04.T
+  - 🇸🇬 新加坡·优选IP-12.T
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
   - 🎯 全球直连
   - 🚀 节点选择
+  - https://t.me/xph_fx,❗️
+  - 🇸🇬 新加坡·优选IP-22.T
+  - 🇸🇬 新加坡·优选IP-07.T
+  - 🇸🇬 新加坡·优选IP-02.T
+  - 🇺🇸 美国-04.T
+  - 🇭🇰 香港-03.T
+  - 🇸🇬 新加坡·优选IP-08.T
+  - 🇯🇵 日本-03.T
+  - 🇸🇬 新加坡-01.T
+  - 🇸🇬 新加坡·优选IP-24.T
+  - 🇸🇬 新加坡·优选IP-13.T
+  - 🇺🇸 美国-03.T
+  - 🇸🇬 新加坡·优选IP-14.T
+  - 🇸🇬 新加坡·优选IP-01.T
+  - 🇰🇷 韩国-04.T
+  - 🇭🇰 香港-01.T
+  - 🇸🇬 新加坡·优选IP-23.T
+  - 🇸🇬 新加坡·优选IP-06.T
+  - 🇭🇰 香港-02.T
+  - 🇯🇵 日本-01.T
+  - 🇰🇷 韩国-01.T
+  - 🇸🇬 新加坡·优选IP-25.T
+  - 🇸🇬 新加坡·优选IP-20.T
+  - 🇸🇬 新加坡-04.T
+  - 🇸🇬 新加坡·优选IP-12.T
 - name: 🍎 苹果服务
   type: select
   proxies:
   - 🚀 节点选择
   - 🎯 全球直连
+  - https://t.me/xph_fx,❗️
+  - 🇸🇬 新加坡·优选IP-22.T
+  - 🇸🇬 新加坡·优选IP-07.T
+  - 🇸🇬 新加坡·优选IP-02.T
+  - 🇺🇸 美国-04.T
+  - 🇭🇰 香港-03.T
+  - 🇸🇬 新加坡·优选IP-08.T
+  - 🇯🇵 日本-03.T
+  - 🇸🇬 新加坡-01.T
+  - 🇸🇬 新加坡·优选IP-24.T
+  - 🇸🇬 新加坡·优选IP-13.T
+  - 🇺🇸 美国-03.T
+  - 🇸🇬 新加坡·优选IP-14.T
+  - 🇸🇬 新加坡·优选IP-01.T
+  - 🇰🇷 韩国-04.T
+  - 🇭🇰 香港-01.T
+  - 🇸🇬 新加坡·优选IP-23.T
+  - 🇸🇬 新加坡·优选IP-06.T
+  - 🇭🇰 香港-02.T
+  - 🇯🇵 日本-01.T
+  - 🇰🇷 韩国-01.T
+  - 🇸🇬 新加坡·优选IP-25.T
+  - 🇸🇬 新加坡·优选IP-20.T
+  - 🇸🇬 新加坡-04.T
+  - 🇸🇬 新加坡·优选IP-12.T
 - name: 📢 谷歌FCM
   type: select
   proxies:
   - 🚀 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
+  - https://t.me/xph_fx,❗️
+  - 🇸🇬 新加坡·优选IP-22.T
+  - 🇸🇬 新加坡·优选IP-07.T
+  - 🇸🇬 新加坡·优选IP-02.T
+  - 🇺🇸 美国-04.T
+  - 🇭🇰 香港-03.T
+  - 🇸🇬 新加坡·优选IP-08.T
+  - 🇯🇵 日本-03.T
+  - 🇸🇬 新加坡-01.T
+  - 🇸🇬 新加坡·优选IP-24.T
+  - 🇸🇬 新加坡·优选IP-13.T
+  - 🇺🇸 美国-03.T
+  - 🇸🇬 新加坡·优选IP-14.T
+  - 🇸🇬 新加坡·优选IP-01.T
+  - 🇰🇷 韩国-04.T
+  - 🇭🇰 香港-01.T
+  - 🇸🇬 新加坡·优选IP-23.T
+  - 🇸🇬 新加坡·优选IP-06.T
+  - 🇭🇰 香港-02.T
+  - 🇯🇵 日本-01.T
+  - 🇰🇷 韩国-01.T
+  - 🇸🇬 新加坡·优选IP-25.T
+  - 🇸🇬 新加坡·优选IP-20.T
+  - 🇸🇬 新加坡-04.T
+  - 🇸🇬 新加坡·优选IP-12.T
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -335,6 +860,31 @@ proxy-groups:
   - 🚀 节点选择
   - 🎯 全球直连
   - ♻️ 自动选择
+  - https://t.me/xph_fx,❗️
+  - 🇸🇬 新加坡·优选IP-22.T
+  - 🇸🇬 新加坡·优选IP-07.T
+  - 🇸🇬 新加坡·优选IP-02.T
+  - 🇺🇸 美国-04.T
+  - 🇭🇰 香港-03.T
+  - 🇸🇬 新加坡·优选IP-08.T
+  - 🇯🇵 日本-03.T
+  - 🇸🇬 新加坡-01.T
+  - 🇸🇬 新加坡·优选IP-24.T
+  - 🇸🇬 新加坡·优选IP-13.T
+  - 🇺🇸 美国-03.T
+  - 🇸🇬 新加坡·优选IP-14.T
+  - 🇸🇬 新加坡·优选IP-01.T
+  - 🇰🇷 韩国-04.T
+  - 🇭🇰 香港-01.T
+  - 🇸🇬 新加坡·优选IP-23.T
+  - 🇸🇬 新加坡·优选IP-06.T
+  - 🇭🇰 香港-02.T
+  - 🇯🇵 日本-01.T
+  - 🇰🇷 韩国-01.T
+  - 🇸🇬 新加坡·优选IP-25.T
+  - 🇸🇬 新加坡·优选IP-20.T
+  - 🇸🇬 新加坡-04.T
+  - 🇸🇬 新加坡·优选IP-12.T
 rules:
 - DOMAIN-SUFFIX,acl4.ssr,🎯 全球直连
 - DOMAIN-SUFFIX,ip6-localhost,🎯 全球直连
@@ -421,7 +971,6 @@ rules:
 - DOMAIN-KEYWORD,guanggao,🛑 全球拦截
 - DOMAIN-KEYWORD,omgmta,🛑 全球拦截
 - DOMAIN-KEYWORD,omniture,🛑 全球拦截
-- DOMAIN-KEYWORD,openx,🛑 全球拦截
 - DOMAIN-KEYWORD,partnerad,🛑 全球拦截
 - DOMAIN-KEYWORD,pingfore,🛑 全球拦截
 - DOMAIN-KEYWORD,socdm,🛑 全球拦截
@@ -733,7 +1282,6 @@ rules:
 - DOMAIN-SUFFIX,switchadhub.com,🛑 全球拦截
 - DOMAIN-SUFFIX,sycbbs.com,🛑 全球拦截
 - DOMAIN-SUFFIX,synacast.com,🛑 全球拦截
-- DOMAIN-SUFFIX,sysdig.com,🛑 全球拦截
 - DOMAIN-SUFFIX,talkingdata.com,🛑 全球拦截
 - DOMAIN-SUFFIX,talkingdata.net,🛑 全球拦截
 - DOMAIN-SUFFIX,tansuotv.com,🛑 全球拦截
@@ -930,6 +1478,9 @@ rules:
 - DOMAIN-SUFFIX,nend.net,🛑 全球拦截
 - DOMAIN-SUFFIX,netshelter.net,🛑 全球拦截
 - DOMAIN-SUFFIX,nexage.com,🛑 全球拦截
+- DOMAIN-SUFFIX,openx.net,🛑 全球拦截
+- DOMAIN-SUFFIX,openxenterprise.com,🛑 全球拦截
+- DOMAIN-SUFFIX,openxmarket.asia,🛑 全球拦截
 - DOMAIN-SUFFIX,owneriq.net,🛑 全球拦截
 - DOMAIN-SUFFIX,pixels.asia,🛑 全球拦截
 - DOMAIN-SUFFIX,plista.com,🛑 全球拦截
@@ -2009,23 +2560,23 @@ rules:
 - DOMAIN-SUFFIX,tralog.ganji.com,🍃 应用净化
 - DOMAIN-SUFFIX,up.qingdaonews.com,🍃 应用净化
 - DOMAIN,alt1-mtalk.google.com,📢 谷歌FCM
-- DOMAIN,alt2-mtalk.google.com,📢 谷歌FCM
-- DOMAIN,alt3-mtalk.google.com,📢 谷歌FCM
-- DOMAIN,alt4-mtalk.google.com,📢 谷歌FCM
-- DOMAIN,alt5-mtalk.google.com,📢 谷歌FCM
-- DOMAIN,alt6-mtalk.google.com,📢 谷歌FCM
-- DOMAIN,alt7-mtalk.google.com,📢 谷歌FCM
-- DOMAIN,alt8-mtalk.google.com,📢 谷歌FCM
-- DOMAIN,mtalk.google.com,📢 谷歌FCM
 - DOMAIN,alt1.mobile-gtalk.l.google.com,📢 谷歌FCM
+- DOMAIN,alt2-mtalk.google.com,📢 谷歌FCM
 - DOMAIN,alt2.mobile-gtalk.l.google.com,📢 谷歌FCM
+- DOMAIN,alt3-mtalk.google.com,📢 谷歌FCM
 - DOMAIN,alt3.mobile-gtalk.l.google.com,📢 谷歌FCM
+- DOMAIN,alt4-mtalk.google.com,📢 谷歌FCM
 - DOMAIN,alt4.mobile-gtalk.l.google.com,📢 谷歌FCM
+- DOMAIN,alt5-mtalk.google.com,📢 谷歌FCM
 - DOMAIN,alt5.mobile-gtalk.l.google.com,📢 谷歌FCM
+- DOMAIN,alt6-mtalk.google.com,📢 谷歌FCM
 - DOMAIN,alt6.mobile-gtalk.l.google.com,📢 谷歌FCM
+- DOMAIN,alt7-mtalk.google.com,📢 谷歌FCM
 - DOMAIN,alt7.mobile-gtalk.l.google.com,📢 谷歌FCM
+- DOMAIN,alt8-mtalk.google.com,📢 谷歌FCM
 - DOMAIN,alt8.mobile-gtalk.l.google.com,📢 谷歌FCM
 - DOMAIN,mobile-gtalk.l.google.com,📢 谷歌FCM
+- DOMAIN,mtalk.google.com,📢 谷歌FCM
 - IP-CIDR,64.233.177.188/32,📢 谷歌FCM,no-resolve
 - IP-CIDR,64.233.186.188/32,📢 谷歌FCM,no-resolve
 - IP-CIDR,64.233.187.188/32,📢 谷歌FCM,no-resolve
@@ -2085,6 +2636,7 @@ rules:
 - DOMAIN,dl.steam.clngaa.com,🎯 全球直连
 - DOMAIN,dl.steam.ksyna.com,🎯 全球直连
 - DOMAIN,dota2.wmsj.cn,🎯 全球直连
+- DOMAIN,gstore.val.manlaxy.com,🎯 全球直连
 - DOMAIN,st.dl.bscstorage.net,🎯 全球直连
 - DOMAIN,st.dl.eccdnx.com,🎯 全球直连
 - DOMAIN,st.dl.pinyuncloud.com,🎯 全球直连
@@ -2220,53 +2772,6 @@ rules:
 - IP-CIDR6,2001:b28:f23f::/48,📲 电报信息,no-resolve
 - DOMAIN-SUFFIX,edgedatg.com,🌍 国外媒体
 - DOMAIN-SUFFIX,go.com,🌍 国外媒体
-- DOMAIN-KEYWORD,anthropic,🌍 国外媒体
-- DOMAIN-KEYWORD,claude,🌍 国外媒体
-- DOMAIN-KEYWORD,openai,🌍 国外媒体
-- DOMAIN,ai.google.dev,🌍 国外媒体
-- DOMAIN,aistudio.google.com,🌍 国外媒体
-- DOMAIN,api.githubcopilot.com,🌍 国外媒体
-- DOMAIN,api.groq.com,🌍 国外媒体
-- DOMAIN,api.together.xyz,🌍 国外媒体
-- DOMAIN,bard.google.com,🌍 国外媒体
-- DOMAIN,console.groq.com,🌍 国外媒体
-- DOMAIN,copilot-proxy.githubusercontent.com,🌍 国外媒体
-- DOMAIN,gemini.google.com,🌍 国外媒体
-- DOMAIN,generativelanguage.googleapis.com,🌍 国外媒体
-- DOMAIN,notebooklm.google.com,🌍 国外媒体
-- DOMAIN,sydney.bing.com,🌍 国外媒体
-- DOMAIN-SUFFIX,ai.azure.com,🌍 国外媒体
-- DOMAIN-SUFFIX,anthropic.com,🌍 国外媒体
-- DOMAIN-SUFFIX,auth0.com,🌍 国外媒体
-- DOMAIN-SUFFIX,bard.google.com,🌍 国外媒体
-- DOMAIN-SUFFIX,chatgpt.com,🌍 国外媒体
-- DOMAIN-SUFFIX,claude.ai,🌍 国外媒体
-- DOMAIN-SUFFIX,claude.com,🌍 国外媒体
-- DOMAIN-SUFFIX,claudeusercontent.com,🌍 国外媒体
-- DOMAIN-SUFFIX,client-api.arkoselabs.com,🌍 国外媒体
-- DOMAIN-SUFFIX,copilot.cloud.microsoft,🌍 国外媒体
-- DOMAIN-SUFFIX,copilot.microsoft.com,🌍 国外媒体
-- DOMAIN-SUFFIX,cursor.com,🌍 国外媒体
-- DOMAIN-SUFFIX,cursor.sh,🌍 国外媒体
-- DOMAIN-SUFFIX,events.statsigapi.net,🌍 国外媒体
-- DOMAIN-SUFFIX,featuregates.org,🌍 国外媒体
-- DOMAIN-SUFFIX,gemini.google.com,🌍 国外媒体
-- DOMAIN-SUFFIX,grazie.ai,🌍 国外媒体
-- DOMAIN-SUFFIX,grazie.aws.intellij.net,🌍 国外媒体
-- DOMAIN-SUFFIX,identrust.com,🌍 国外媒体
-- DOMAIN-SUFFIX,intercom.io,🌍 国外媒体
-- DOMAIN-SUFFIX,intercomcdn.com,🌍 国外媒体
-- DOMAIN-SUFFIX,jetbrains.ai,🌍 国外媒体
-- DOMAIN-SUFFIX,makersuite.google.com,🌍 国外媒体
-- DOMAIN-SUFFIX,meta.ai,🌍 国外媒体
-- DOMAIN-SUFFIX,mistral.ai,🌍 国外媒体
-- DOMAIN-SUFFIX,oaistatic.com,🌍 国外媒体
-- DOMAIN-SUFFIX,oaiusercontent.com,🌍 国外媒体
-- DOMAIN-SUFFIX,openai.com,🌍 国外媒体
-- DOMAIN-SUFFIX,openaiapi-site.azureedge.net,🌍 国外媒体
-- DOMAIN-SUFFIX,perplexity.ai,🌍 国外媒体
-- DOMAIN-SUFFIX,sora.com,🌍 国外媒体
-- DOMAIN-SUFFIX,x.ai,🌍 国外媒体
 - DOMAIN-KEYWORD,abematv.akamaized.net,🌍 国外媒体
 - DOMAIN-SUFFIX,abema.io,🌍 国外媒体
 - DOMAIN-SUFFIX,abema.tv,🌍 国外媒体
@@ -2503,22 +3008,6 @@ rules:
 - DOMAIN-SUFFIX,olevod.io,🌍 国外媒体
 - DOMAIN-SUFFIX,olevod.tv,🌍 国外媒体
 - DOMAIN-SUFFIX,olevodtv.com,🌍 国外媒体
-- DOMAIN-KEYWORD,openai,🌍 国外媒体
-- DOMAIN-SUFFIX,auth0.com,🌍 国外媒体
-- DOMAIN-SUFFIX,challenges.cloudflare.com,🌍 国外媒体
-- DOMAIN-SUFFIX,chatgpt.com,🌍 国外媒体
-- DOMAIN-SUFFIX,client-api.arkoselabs.com,🌍 国外媒体
-- DOMAIN-SUFFIX,events.statsigapi.net,🌍 国外媒体
-- DOMAIN-SUFFIX,featuregates.org,🌍 国外媒体
-- DOMAIN-SUFFIX,identrust.com,🌍 国外媒体
-- DOMAIN-SUFFIX,intercom.io,🌍 国外媒体
-- DOMAIN-SUFFIX,intercomcdn.com,🌍 国外媒体
-- DOMAIN-SUFFIX,oaistatic.com,🌍 国外媒体
-- DOMAIN-SUFFIX,oaiusercontent.com,🌍 国外媒体
-- DOMAIN-SUFFIX,openai.com,🌍 国外媒体
-- DOMAIN-SUFFIX,openaiapi-site.azureedge.net,🌍 国外媒体
-- DOMAIN-SUFFIX,sentry.io,🌍 国外媒体
-- DOMAIN-SUFFIX,stripe.com,🌍 国外媒体
 - DOMAIN-SUFFIX,pbs.org,🌍 国外媒体
 - DOMAIN-SUFFIX,pandora.com,🌍 国外媒体
 - DOMAIN-SUFFIX,phncdn.com,🌍 国外媒体
@@ -2528,6 +3017,7 @@ rules:
 - DOMAIN-SUFFIX,qobuz.com,🌍 国外媒体
 - DOMAIN-SUFFIX,p-cdn.us,🌍 国外媒体
 - DOMAIN-SUFFIX,sndcdn.com,🌍 国外媒体
+- DOMAIN-SUFFIX,soundcloud.cloud,🌍 国外媒体
 - DOMAIN-SUFFIX,soundcloud.com,🌍 国外媒体
 - DOMAIN-KEYWORD,-spotify-,🌍 国外媒体
 - DOMAIN-KEYWORD,spotify.com,🌍 国外媒体
@@ -2746,6 +3236,61 @@ rules:
 - DOMAIN-SUFFIX,vimeo.com,🚀 节点选择
 - DOMAIN-SUFFIX,vine.co,🚀 节点选择
 - DOMAIN-SUFFIX,vox-cdn.com,🚀 节点选择
+- DOMAIN,ai.google.dev,🚀 节点选择
+- DOMAIN,aistudio.google.com,🚀 节点选择
+- DOMAIN,api.githubcopilot.com,🚀 节点选择
+- DOMAIN,api.groq.com,🚀 节点选择
+- DOMAIN,api.together.xyz,🚀 节点选择
+- DOMAIN,bard.google.com,🚀 节点选择
+- DOMAIN,console.groq.com,🚀 节点选择
+- DOMAIN,copilot-proxy.githubusercontent.com,🚀 节点选择
+- DOMAIN,gemini.google.com,🚀 节点选择
+- DOMAIN,geminiweb-pa.clients.google.com,🚀 节点选择
+- DOMAIN,geminiweb-pa.clients6.google.com,🚀 节点选择
+- DOMAIN,generativelanguage.googleapis.com,🚀 节点选择
+- DOMAIN,notebooklm-pa.googleapis.com,🚀 节点选择
+- DOMAIN,notebooklm.google.com,🚀 节点选择
+- DOMAIN,sydney.bing.com,🚀 节点选择
+- DOMAIN-KEYWORD,anthropic,🚀 节点选择
+- DOMAIN-KEYWORD,antigravity,🚀 节点选择
+- DOMAIN-KEYWORD,claude,🚀 节点选择
+- DOMAIN-KEYWORD,openai,🚀 节点选择
+- DOMAIN-SUFFIX,ai.azure.com,🚀 节点选择
+- DOMAIN-SUFFIX,anthropic.com,🚀 节点选择
+- DOMAIN-SUFFIX,auth0.com,🚀 节点选择
+- DOMAIN-SUFFIX,bard.google.com,🚀 节点选择
+- DOMAIN-SUFFIX,chatgpt.com,🚀 节点选择
+- DOMAIN-SUFFIX,clau.de,🚀 节点选择
+- DOMAIN-SUFFIX,claude.ai,🚀 节点选择
+- DOMAIN-SUFFIX,claude.com,🚀 节点选择
+- DOMAIN-SUFFIX,claudeusercontent.com,🚀 节点选择
+- DOMAIN-SUFFIX,client-api.arkoselabs.com,🚀 节点选择
+- DOMAIN-SUFFIX,copilot.cloud.microsoft,🚀 节点选择
+- DOMAIN-SUFFIX,copilot.microsoft.com,🚀 节点选择
+- DOMAIN-SUFFIX,cursor.com,🚀 节点选择
+- DOMAIN-SUFFIX,cursor.sh,🚀 节点选择
+- DOMAIN-SUFFIX,events.statsigapi.net,🚀 节点选择
+- DOMAIN-SUFFIX,featuregates.org,🚀 节点选择
+- DOMAIN-SUFFIX,gemini.google.com,🚀 节点选择
+- DOMAIN-SUFFIX,grazie.ai,🚀 节点选择
+- DOMAIN-SUFFIX,grazie.aws.intellij.net,🚀 节点选择
+- DOMAIN-SUFFIX,grok.com,🚀 节点选择
+- DOMAIN-SUFFIX,identrust.com,🚀 节点选择
+- DOMAIN-SUFFIX,intercom.io,🚀 节点选择
+- DOMAIN-SUFFIX,intercomcdn.com,🚀 节点选择
+- DOMAIN-SUFFIX,jetbrains.ai,🚀 节点选择
+- DOMAIN-SUFFIX,makersuite.google.com,🚀 节点选择
+- DOMAIN-SUFFIX,meta.ai,🚀 节点选择
+- DOMAIN-SUFFIX,mistral.ai,🚀 节点选择
+- DOMAIN-SUFFIX,notebooklm.google,🚀 节点选择
+- DOMAIN-SUFFIX,notebooklm.google.com,🚀 节点选择
+- DOMAIN-SUFFIX,oaistatic.com,🚀 节点选择
+- DOMAIN-SUFFIX,oaiusercontent.com,🚀 节点选择
+- DOMAIN-SUFFIX,openai.com,🚀 节点选择
+- DOMAIN-SUFFIX,openaiapi-site.azureedge.net,🚀 节点选择
+- DOMAIN-SUFFIX,perplexity.ai,🚀 节点选择
+- DOMAIN-SUFFIX,sora.com,🚀 节点选择
+- DOMAIN-SUFFIX,x.ai,🚀 节点选择
 - DOMAIN-SUFFIX,amazon.co.jp,🚀 节点选择
 - DOMAIN-SUFFIX,amazon.com,🚀 节点选择
 - DOMAIN-SUFFIX,amazonaws.com,🚀 节点选择
@@ -2895,8 +3440,23 @@ rules:
 - IP-CIDR,119.235.236.0/23,🚀 节点选择,no-resolve
 - IP-CIDR,147.92.128.0/17,🚀 节点选择,no-resolve
 - IP-CIDR,203.104.128.0/19,🚀 节点选择,no-resolve
-- DOMAIN-SUFFIX,openai.com,🚀 节点选择
+- DOMAIN-KEYWORD,openai,🚀 节点选择
+- DOMAIN-SUFFIX,auth0.com,🚀 节点选择
 - DOMAIN-SUFFIX,challenges.cloudflare.com,🚀 节点选择
+- DOMAIN-SUFFIX,chatgpt.com,🚀 节点选择
+- DOMAIN-SUFFIX,client-api.arkoselabs.com,🚀 节点选择
+- DOMAIN-SUFFIX,events.statsigapi.net,🚀 节点选择
+- DOMAIN-SUFFIX,featuregates.org,🚀 节点选择
+- DOMAIN-SUFFIX,identrust.com,🚀 节点选择
+- DOMAIN-SUFFIX,intercom.io,🚀 节点选择
+- DOMAIN-SUFFIX,intercomcdn.com,🚀 节点选择
+- DOMAIN-SUFFIX,oaistatic.com,🚀 节点选择
+- DOMAIN-SUFFIX,oaiusercontent.com,🚀 节点选择
+- DOMAIN-SUFFIX,openai.com,🚀 节点选择
+- DOMAIN-SUFFIX,openaiapi-site.azureedge.net,🚀 节点选择
+- DOMAIN-SUFFIX,sentry.io,🚀 节点选择
+- DOMAIN-SUFFIX,sora.com,🚀 节点选择
+- DOMAIN-SUFFIX,stripe.com,🚀 节点选择
 - DOMAIN-KEYWORD,1drv,🚀 节点选择
 - DOMAIN-KEYWORD,onedrive,🚀 节点选择
 - DOMAIN-KEYWORD,skydrive,🚀 节点选择
@@ -2950,7 +3510,6 @@ rules:
 - DOMAIN-SUFFIX,steamcommunity.com,🚀 节点选择
 - DOMAIN-SUFFIX,steamgames.com,🚀 节点选择
 - DOMAIN-SUFFIX,steampowered.com,🚀 节点选择
-- DOMAIN-SUFFIX,steamserver.net,🚀 节点选择
 - DOMAIN-SUFFIX,steamstatic.com,🚀 节点选择
 - DOMAIN-SUFFIX,steamstat.us,🚀 节点选择
 - DOMAIN,steambroadcast.akamaized.net,🚀 节点选择
@@ -3336,6 +3895,7 @@ rules:
 - DOMAIN,wmsjsteam.com,🎯 全球直连
 - DOMAIN,dl.steam.clngaa.com,🎯 全球直连
 - DOMAIN,dl.steam.ksyna.com,🎯 全球直连
+- DOMAIN,gstore.val.manlaxy.com,🎯 全球直连
 - DOMAIN,st.dl.bscstorage.net,🎯 全球直连
 - DOMAIN,st.dl.eccdnx.com,🎯 全球直连
 - DOMAIN,st.dl.pinyuncloud.com,🎯 全球直连
@@ -3344,6 +3904,7 @@ rules:
 - DOMAIN,steampowered.com.8686c.com,🎯 全球直连
 - DOMAIN,steamstatic.com.8686c.com,🎯 全球直连
 - DOMAIN-SUFFIX,foxmail.com,🎯 全球直连
+- DOMAIN-SUFFIX,gcloudsvcs.com,🎯 全球直连
 - DOMAIN-SUFFIX,gtimg.com,🎯 全球直连
 - DOMAIN-SUFFIX,idqqimg.com,🎯 全球直连
 - DOMAIN-SUFFIX,igamecj.com,🎯 全球直连
@@ -3654,6 +4215,12 @@ rules:
 - DOMAIN-SUFFIX,zhuihd.com,🎯 全球直连
 - DOMAIN-SUFFIX,cmbchina.com,🎯 全球直连
 - DOMAIN-SUFFIX,95516.com,🎯 全球直连
+- DOMAIN,cn.download.nvidia.com,🎯 全球直连
+- DOMAIN-SUFFIX,made-in-china.com,🎯 全球直连
+- DOMAIN-SUFFIX,micstatic.com,🎯 全球直连
+- DOMAIN-SUFFIX,focuschina.com,🎯 全球直连
+- DOMAIN-SUFFIX,vemic.com,🎯 全球直连
+- DOMAIN-SUFFIX,trademessenger.com,🎯 全球直连
 - IP-CIDR,8.128.0.0/10,🎯 全球直连,no-resolve
 - IP-CIDR,8.209.32.0/22,🎯 全球直连,no-resolve
 - IP-CIDR,8.209.40.0/21,🎯 全球直连,no-resolve
